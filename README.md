@@ -4,7 +4,7 @@ La tabla de datos como dos nubes de puntos: distancias, el análisis general por
 
 **Ver en línea:** https://aaramirez.github.io/mate-multivariante/
 
-Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada para revisión.
+Este repositorio solo tiene el sitio generado. Curso completo: 11 capítulos con laboratorios interactivos, diagramas y prácticas. Los datos ficticios del curso (60 ciudades, la encuesta de movilidad y las distancias por carretera) están en `datos/`.
 
 | # | Capítulo |
 |---|---|

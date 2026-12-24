@@ -9,3 +9,23 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/mate-multivariante/temario.md)
+
+## Parte 1 · La tabla de datos como geometría
+
+- [01. Tablas y distancias](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.md)
+- [02. Análisis general](https://aaramirez.github.io/mate-multivariante/02-analisis-general.md)
+- [03. Invarianza y Klein](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.md)
+
+## Parte 2 · Reducir la dimensión
+
+- [04. Componentes principales](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.md)
+- [05. Subespacios principales](https://aaramirez.github.io/mate-multivariante/05-componentes-multidimensionales.md)
+- [06. Análisis factorial](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.md)
+- [07. Correspondencias](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.md)
+- [08. Correspondencias múltiples](https://aaramirez.github.io/mate-multivariante/08-correspondencias-multiples.md)
+
+## Parte 3 · Agrupar, separar y relacionar
+
+- [09. Conglomerados](https://aaramirez.github.io/mate-multivariante/09-conglomerados.md)
+- [10. Discriminante](https://aaramirez.github.io/mate-multivariante/10-discriminante.md)
+- [11. Canónica y escalamiento](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.md)

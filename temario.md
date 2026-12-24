@@ -126,7 +126,7 @@ El plano que mejor muestra la nube de ciudades y el círculo que muestra cómo s
 Ver el ACP no como una sucesión de ejes sino como la elección del mejor k-plano entre todos los posibles.
 
 - Componentes principales en R²: la elipse de dispersión
-- Dispersión multidimensional: el mejor k-plano en Rⁿ
+- Dispersión multidimensional: el mejor k-plano en Rᵖ
 - La variedad de Grassmann: el espacio de todos los k-planos
 - La inercia como función sobre la Grassmanniana y sus puntos críticos
 - Ángulos principales entre subespacios y la estabilidad de un plano principal
@@ -207,7 +207,7 @@ Muchas variables categóricas a la vez: la tabla disyuntiva completa y la tabla 
 **Laboratorios**
 
 - Agrega preguntas a la encuesta y mira cómo cada modalidad se coloca en el plano y arrastra a los individuos que la eligieron
-- Haz rara una modalidad y mira cómo domina el primer eje
+- Haz rara una modalidad y mira en qué eje crece su contribución: nunca en el primero, y el metro casi se lleva un eje tardío
 - De la tabla disyuntiva completa a la de Burt: marca las respuestas de cinco encuestados y mira cómo se arman las dos tablas, celda por celda
 - La corrección de las tasas de inercia: mira las tasas brutas y corregidas lado a lado y por qué las brutas subestiman lo que explica el primer eje
 
