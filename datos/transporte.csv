@@ -1,0 +1,61 @@
+ciudad,a_pie,bicicleta,bus,metro,auto,moto
+Arenal,81,8,145,0,52,62
+Bahía Seca,70,65,114,0,30,42
+Cardonal,102,6,96,0,52,39
+Dunas,79,5,140,0,32,85
+El Salitre,78,3,144,0,70,64
+Huerta Vieja,91,9,123,0,58,45
+Los Cactus,90,6,95,0,34,62
+Mirasol,73,18,102,0,144,26
+Palmar,85,19,84,0,120,25
+Piedra Blanca,50,6,131,93,71,28
+Puerto Alba,28,14,115,133,90,16
+Punta Coral,115,11,73,0,48,42
+Río Seco,61,59,178,0,44,31
+Sabanal,70,3,163,0,69,50
+San Lucero,81,42,131,0,15,52
+Solana,40,12,108,96,96,32
+Tierra Roja,75,13,143,0,77,50
+Valle Ocre,82,5,137,0,74,34
+Villa Brisa,96,19,120,0,20,59
+Yaguar,113,12,45,0,50,25
+Altamira,83,24,78,46,48,27
+Bellavista,70,10,79,0,134,26
+Campo Real,98,14,75,0,80,33
+Cerro Azul,78,22,115,0,80,32
+Cruz Alta,86,8,125,0,54,32
+El Mirador,77,32,113,0,96,25
+La Capital,18,25,84,164,132,5
+Las Torres,66,117,92,0,26,21
+Los Robles,46,21,92,103,103,20
+Monte Claro,64,17,91,0,166,13
+Nueva Aurora,70,24,120,0,116,22
+Pinares,69,35,149,0,51,23
+Puente Viejo,72,19,149,0,88,18
+Rinconada,78,44,110,0,94,22
+San Andrés del Valle,99,57,39,0,59,17
+Santa Inés,92,24,64,0,114,12
+Tres Ríos,33,12,121,121,89,14
+Valle Sereno,81,11,89,0,103,18
+Villa Real,93,10,79,0,100,23
+Vista Hermosa,48,18,72,0,225,12
+Bosque Alto,110,12,84,0,41,14
+Brumas,78,15,149,0,50,22
+Cumbres,58,22,173,0,103,9
+El Helecho,78,27,122,0,56,28
+Fiordo,73,41,94,0,107,9
+Isla Verde,75,34,112,0,98,14
+La Neblina,66,19,167,0,59,25
+Lago Hondo,35,60,87,100,96,5
+Los Abetos,72,37,153,0,59,17
+Los Pinos,58,47,93,0,130,7
+Musgo,56,10,209,0,47,22
+Niebla Alta,71,16,132,0,76,15
+Puerto Frío,35,2,167,0,150,20
+Río Claro,72,9,129,0,109,16
+Robledal,75,5,90,0,109,9
+San Cristóbal del Lago,63,34,133,0,98,12
+Sauces,21,26,101,132,109,10
+Ventisca,69,20,163,0,63,14
+Villa Nevada,69,15,107,0,126,15
+Ventisquero,50,27,138,0,139,10
