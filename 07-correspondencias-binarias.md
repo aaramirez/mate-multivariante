@@ -50,7 +50,7 @@ $$
 S=D_r^{-1/2}\bigl(P-rc^\top\bigr)D_c^{-1/2},\qquad S_{ij}=\frac{p_{ij}-r_ic_j}{\sqrt{r_ic_j}} .\tag{7.2}
 $$
 
-**Demostración · [Proposición 7.3](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#mv07-prop-s).** Es una multiplicación: $D_r^{1/2}\bigl(D_r^{-1}P-\mathbf 1c^\top\bigr)D_c^{-1/2}=D_r^{-1/2}P\,D_c^{-1/2}-D_r^{1/2}\mathbf 1c^\top D_c^{-1/2}$, y como $D_r^{1/2}\mathbf 1=D_r^{-1/2}r$, el segundo término es $D_r^{-1/2}rc^\top D_c^{-1/2}$. Se saca el factor común. La entrada $(i,j)$ es $(p_{ij}-r_ic_j)/\sqrt{r_ic_j}$. $\blacksquare$
+**Demostración · [Proposición 7.3](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#mv07-prop-s).** Es una multiplicación: $D_r^{1/2}\bigl(D_r^{-1}P-\mathbf 1c^\top\bigr)D_c^{-1/2}=D_r^{-1/2}P\,D_c^{-1/2}-D_r^{1/2}\mathbf 1c^\top D_c^{-1/2}$, y como $D_r^{1/2}\mathbf 1=D_r^{-1/2}r$, el segundo término es $D_r^{-1/2}rc^\top D_c^{-1/2}$. Se saca el factor común. La entrada $(i,j)$ es $(p_{ij}-r_ic_j)/\sqrt{r_ic_j}$.
 
 ∎
 
@@ -66,7 +66,7 @@ Un perfil fila tiene sus $q$ coordenadas no negativas y suma 1: es un punto del 
 
 **Proposición 7.4** (el centro de gravedad es el perfil medio). El centro de gravedad de la nube de perfiles fila, con pesos $r_i$, es $c$.
 
-**Demostración · [Proposición 7.4](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#mv07-prop-g).** La coordenada $j$ del centro es $\sum_ir_i\,(p_{ij}/r_i)=\sum_ip_{ij}=c_j$. $\blacksquare$
+**Demostración · [Proposición 7.4](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#mv07-prop-g).** La coordenada $j$ del centro es $\sum_ir_i\,(p_{ij}/r_i)=\sum_ip_{ij}=c_j$.
 
 ∎
 
@@ -100,7 +100,7 @@ $$
 \frac1{c_j}\Bigl(q_i\tfrac{c_j}{r_i}-q_{i'}\tfrac{c_j}{r_{i'}}\Bigr)^2+\frac1{c_{j'}}\Bigl(q_i\tfrac{c_{j'}}{r_i}-q_{i'}\tfrac{c_{j'}}{r_{i'}}\Bigr)^2=(c_j+c_{j'})\Bigl(\frac{q_i}{r_i}-\frac{q_{i'}}{r_{i'}}\Bigr)^2 ,
 $$
 
-porque el factor $c_j^2/c_j=c_j$ sale de cada paréntesis. Después vale $\frac1{c_J}\bigl(q_i\frac{c_J}{r_i}-q_{i'}\frac{c_J}{r_{i'}}\bigr)^2=c_J\bigl(\frac{q_i}{r_i}-\frac{q_{i'}}{r_{i'}}\bigr)^2$, que es lo mismo. Para las filas se repite el argumento con $r_i$ en vez de $c_j$. $\blacksquare$
+porque el factor $c_j^2/c_j=c_j$ sale de cada paréntesis. Después vale $\frac1{c_J}\bigl(q_i\frac{c_J}{r_i}-q_{i'}\frac{c_J}{r_{i'}}\bigr)^2=c_J\bigl(\frac{q_i}{r_i}-\frac{q_{i'}}{r_{i'}}\bigr)^2$, que es lo mismo. Para las filas se repite el argumento con $r_i$ en vez de $c_j$.
 
 ∎
 
@@ -136,7 +136,7 @@ $$
 r_i\,d^2(i,c)=\sum_j\frac{r_i}{c_j}\cdot\frac{(p_{ij}-r_ic_j)^2}{r_i^2}=\sum_j\frac{(p_{ij}-r_ic_j)^2}{r_ic_j}.
 $$
 
-Sumando sobre $i$ se tiene la primera igualdad. Para la segunda, $n_{ij}-E_{ij}=n(p_{ij}-r_ic_j)$ y $E_{ij}=nr_ic_j$, así que $\frac{(n_{ij}-E_{ij})^2}{E_{ij}}=n\frac{(p_{ij}-r_ic_j)^2}{r_ic_j}$, y sumando, $\chi^2=nI$. Por último, $I$ es la suma de los cuadrados de las entradas de $S$, y la suma de los cuadrados de las entradas es la traza de $S^\top S$, es decir, la suma de sus valores propios $\lambda_k$ (cap. 2). La nube de columnas tiene por matriz la transpuesta de $S$, que tiene la misma norma de Frobenius. $\blacksquare$
+Sumando sobre $i$ se tiene la primera igualdad. Para la segunda, $n_{ij}-E_{ij}=n(p_{ij}-r_ic_j)$ y $E_{ij}=nr_ic_j$, así que $\frac{(n_{ij}-E_{ij})^2}{E_{ij}}=n\frac{(p_{ij}-r_ic_j)^2}{r_ic_j}$, y sumando, $\chi^2=nI$. Por último, $I$ es la suma de los cuadrados de las entradas de $S$, y la suma de los cuadrados de las entradas es la traza de $S^\top S$, es decir, la suma de sus valores propios $\lambda_k$ (cap. 2). La nube de columnas tiene por matriz la transpuesta de $S$, que tiene la misma norma de Frobenius.
 
 ∎
 
@@ -186,7 +186,7 @@ $$
 \sigma_ku_{ik}=\sum_j\frac{p_{ij}-r_ic_j}{\sqrt{r_ic_j}}\,v_{jk}=\frac1{\sqrt{r_i}}\sum_j(p_{ij}-r_ic_j)\frac{G_{jk}}{\sigma_k},
 $$
 
-porque $v_{jk}=\sqrt{c_j}\,G_{jk}/\sigma_k$ por [(7.5)](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#eq:mv07-coord). La parte $-r_i\sum_jc_jG_{jk}$ vale cero, y queda $\sigma_ku_{ik}=\frac{1}{\sigma_k\sqrt{r_i}}\sum_jp_{ij}G_{jk}$. Como $u_{ik}\sigma_k=\sqrt{r_i}F_{ik}$, se despeja $F_{ik}=\frac1{\sigma_k}\sum_j\frac{p_{ij}}{r_i}G_{jk}$. La otra fórmula sale de $S^\top u_k=\sigma_kv_k$ de la misma manera. $\blacksquare$
+porque $v_{jk}=\sqrt{c_j}\,G_{jk}/\sigma_k$ por [(7.5)](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#eq:mv07-coord). La parte $-r_i\sum_jc_jG_{jk}$ vale cero, y queda $\sigma_ku_{ik}=\frac{1}{\sigma_k\sqrt{r_i}}\sum_jp_{ij}G_{jk}$. Como $u_{ik}\sigma_k=\sqrt{r_i}F_{ik}$, se despeja $F_{ik}=\frac1{\sigma_k}\sum_j\frac{p_{ij}}{r_i}G_{jk}$. La otra fórmula sale de $S^\top u_k=\sigma_kv_k$ de la misma manera.
 
 ∎
 
@@ -220,7 +220,7 @@ $$
 
 y truncada en $s$ ejes retenidos es la mejor aproximación de rango $s$ de $S$ (Eckart-Young, [cap. 2](https://aaramirez.github.io/mate-multivariante/02-analisis-general.html)), con error de $\chi^2$ igual a $n\sum_{k>s}\lambda_k$.
 
-**Demostración · [Teorema 7.8](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#mv07-reconst).** De $S=\sum_k\sigma_ku_kv_k^\top$ y $u_{ik}=\sqrt{r_i}F_{ik}/\sigma_k$, $v_{jk}=\sqrt{c_j}G_{jk}/\sigma_k$ se tiene $S_{ij}=\sqrt{r_ic_j}\sum_kF_{ik}G_{jk}/\sigma_k$. Y de [(7.2)](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#eq:mv07-S), $p_{ij}=r_ic_j+\sqrt{r_ic_j}\,S_{ij}$. Se sustituye. La parte de Eckart-Young es el cap. 2: el error de la mejor aproximación de rango $s$ en norma de Frobenius al cuadrado es la suma de los $\sigma_k^2$ descartados, y esa norma es la inercia. $\blacksquare$
+**Demostración · [Teorema 7.8](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#mv07-reconst).** De $S=\sum_k\sigma_ku_kv_k^\top$ y $u_{ik}=\sqrt{r_i}F_{ik}/\sigma_k$, $v_{jk}=\sqrt{c_j}G_{jk}/\sigma_k$ se tiene $S_{ij}=\sqrt{r_ic_j}\sum_kF_{ik}G_{jk}/\sigma_k$. Y de [(7.2)](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#eq:mv07-S), $p_{ij}=r_ic_j+\sqrt{r_ic_j}\,S_{ij}$. Se sustituye. La parte de Eckart-Young es el cap. 2: el error de la mejor aproximación de rango $s$ en norma de Frobenius al cuadrado es la suma de los $\sigma_k^2$ descartados, y esa norma es la inercia.
 
 ∎
 

@@ -37,7 +37,7 @@ $$
 
 La segunda igualdad vale para todo $u$. En consecuencia, minimizar $d(u)$ (Pearson) y maximizar $a(u)=u^\top Ru$ (Hotelling) son el mismo problema, y su solución es el vector propio $u_1$ de $R$ con el mayor valor propio, con $a(u_1)=\lambda_1$.
 
-**Demostración · [Proposición 4.1](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-pearson-hotelling).** Para cada punto, el vector $z_i$ se descompone en su parte sobre la recta, $(z_i^\top u)u$, y su parte perpendicular $z_i-(z_i^\top u)u$, que son ortogonales porque $u^\top\bigl(z_i-(z_i^\top u)u\bigr)=z_i^\top u-z_i^\top u\,\|u\|^2=0$. Por Pitágoras, $\|z_i\|^2=(z_i^\top u)^2+\|z_i-(z_i^\top u)u\|^2$. Se promedia sobre $i$: el primer sumando da $a(u)$ y el segundo $d(u)$, y el promedio de $\|z_i\|^2$ no depende de $u$. Es la traza de $R$, porque $\frac1n\sum_i\|z_i\|^2=\operatorname{tr}\bigl(\frac1nZ^\top Z\bigr)$. Además $a(u)=\frac1n\sum_iu^\top z_iz_i^\top u=u^\top\bigl(\frac1nZ^\top Z\bigr)u=u^\top Ru$. Como $a+d=p$ es constante, $d$ es mínimo exactamente donde $a$ es máximo. Que el máximo de $u^\top Ru$ con $\|u\|=1$ es $\lambda_1$ y se alcanza en $u_1$ se demostró en el [cap. 2](https://aaramirez.github.io/mate-multivariante/02-analisis-general.html) (con multiplicadores de Lagrange y con el teorema espectral). $\blacksquare$
+**Demostración · [Proposición 4.1](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-pearson-hotelling).** Para cada punto, el vector $z_i$ se descompone en su parte sobre la recta, $(z_i^\top u)u$, y su parte perpendicular $z_i-(z_i^\top u)u$, que son ortogonales porque $u^\top\bigl(z_i-(z_i^\top u)u\bigr)=z_i^\top u-z_i^\top u\,\|u\|^2=0$. Por Pitágoras, $\|z_i\|^2=(z_i^\top u)^2+\|z_i-(z_i^\top u)u\|^2$. Se promedia sobre $i$: el primer sumando da $a(u)$ y el segundo $d(u)$, y el promedio de $\|z_i\|^2$ no depende de $u$. Es la traza de $R$, porque $\frac1n\sum_i\|z_i\|^2=\operatorname{tr}\bigl(\frac1nZ^\top Z\bigr)$. Además $a(u)=\frac1n\sum_iu^\top z_iz_i^\top u=u^\top\bigl(\frac1nZ^\top Z\bigr)u=u^\top Ru$. Como $a+d=p$ es constante, $d$ es mínimo exactamente donde $a$ es máximo. Que el máximo de $u^\top Ru$ con $\|u\|=1$ es $\lambda_1$ y se alcanza en $u_1$ se demostró en el [cap. 2](https://aaramirez.github.io/mate-multivariante/02-analisis-general.html) (con multiplicadores de Lagrange y con el teorema espectral).
 
 ∎
 
@@ -79,7 +79,7 @@ $$
 
 es decir, $\operatorname{Var}(C_k)=\lambda_k$ y componentes distintas no están correlacionadas. La suma de las varianzas de las $p$ componentes es $\sum_k\lambda_k=\operatorname{tr}R=p$: la varianza total de los indicadores estandarizados, que es la inercia de la nube.
 
-**Demostración · [Proposición 4.2](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-varianza).** La media de $C_k$ es $\frac1n\mathbf 1^\top Zu_k=0$ porque las columnas de $Z$ tienen media 0. El producto $\frac1nC_k^\top C_l=\frac1nu_k^\top Z^\top Zu_l=u_k^\top Ru_l$. Como $Ru_l=\lambda_lu_l$ y los vectores propios de una matriz simétrica son ortonormales, $u_k^\top Ru_l=\lambda_lu_k^\top u_l=\lambda_l\delta_{kl}$. La traza de $R$ es la suma de sus valores propios (es invariante por el cambio de base ortonormal $R=U\Lambda U^\top$, porque $\operatorname{tr}(U\Lambda U^\top)=\operatorname{tr}(\Lambda U^\top U)$) y, por ser $R$ una matriz de correlaciones, cada entrada diagonal vale 1, luego $\operatorname{tr}R=p$. $\blacksquare$
+**Demostración · [Proposición 4.2](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-varianza).** La media de $C_k$ es $\frac1n\mathbf 1^\top Zu_k=0$ porque las columnas de $Z$ tienen media 0. El producto $\frac1nC_k^\top C_l=\frac1nu_k^\top Z^\top Zu_l=u_k^\top Ru_l$. Como $Ru_l=\lambda_lu_l$ y los vectores propios de una matriz simétrica son ortonormales, $u_k^\top Ru_l=\lambda_lu_k^\top u_l=\lambda_l\delta_{kl}$. La traza de $R$ es la suma de sus valores propios (es invariante por el cambio de base ortonormal $R=U\Lambda U^\top$, porque $\operatorname{tr}(U\Lambda U^\top)=\operatorname{tr}(\Lambda U^\top U)$) y, por ser $R$ una matriz de correlaciones, cada entrada diagonal vale 1, luego $\operatorname{tr}R=p$.
 
 ∎
 
@@ -91,7 +91,7 @@ $$
 \operatorname{corr}(z^j,C_k)=\sqrt{\lambda_k}\;u_{jk}=G_{jk}.\tag{4.3}
 $$
 
-**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-correlacion).** Los dos tienen media 0, de modo que la correlación es la covarianza dividida por las desviaciones. $\operatorname{Var}(z^j)=1$ porque el indicador está reducido y $\operatorname{Var}(C_k)=\lambda_k$ por [(4.2)](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#eq:mv04-var). La covarianza es $\frac1n(z^j)^\top C_k=\frac1n(z^j)^\top Zu_k=\bigl(\tfrac1nZ^\top Zu_k\bigr)_j=(Ru_k)_j=\lambda_ku_{jk}$. Entonces $\operatorname{corr}=\lambda_ku_{jk}/(1\cdot\sqrt{\lambda_k})=\sqrt{\lambda_k}\,u_{jk}$. $\blacksquare$
+**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-correlacion).** Los dos tienen media 0, de modo que la correlación es la covarianza dividida por las desviaciones. $\operatorname{Var}(z^j)=1$ porque el indicador está reducido y $\operatorname{Var}(C_k)=\lambda_k$ por [(4.2)](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#eq:mv04-var). La covarianza es $\frac1n(z^j)^\top C_k=\frac1n(z^j)^\top Zu_k=\bigl(\tfrac1nZ^\top Zu_k\bigr)_j=(Ru_k)_j=\lambda_ku_{jk}$. Entonces $\operatorname{corr}=\lambda_ku_{jk}/(1\cdot\sqrt{\lambda_k})=\sqrt{\lambda_k}\,u_{jk}$.
 
 ∎
 
@@ -140,7 +140,7 @@ Para los **indicadores** valen las mismas ideas, con una simplificación: la con
 
 **Proposición 4.4** (los indicadores caen dentro del círculo unidad). Para cada indicador $j$, $\sum_{k=1}^pG_{jk}^2=1$. En consecuencia $G_{j1}^2+G_{j2}^2\le1$, la flecha del indicador queda dentro del círculo de radio 1 y su longitud al cuadrado es la calidad de $j$ en el plano.
 
-**Demostración · [Proposición 4.4](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-circulo).** Con $R=U\Lambda U^\top$, la entrada diagonal es $R_{jj}=\sum_k\lambda_ku_{jk}^2=\sum_kG_{jk}^2$. Pero $R_{jj}=1$ (es la varianza del indicador reducido), así que la suma vale 1. Con todos los sumandos no negativos, los dos primeros suman a lo más 1. Geométricamente: $z^j$ tiene norma 1 y los $G_{jk}$ son sus coordenadas respecto de los $v_k$ ortonormales. $\blacksquare$
+**Demostración · [Proposición 4.4](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-circulo).** Con $R=U\Lambda U^\top$, la entrada diagonal es $R_{jj}=\sum_k\lambda_ku_{jk}^2=\sum_kG_{jk}^2$. Pero $R_{jj}=1$ (es la varianza del indicador reducido), así que la suma vale 1. Con todos los sumandos no negativos, los dos primeros suman a lo más 1. Geométricamente: $z^j$ tiene norma 1 y los $G_{jk}$ son sus coordenadas respecto de los $v_k$ ortonormales.
 
 ∎
 

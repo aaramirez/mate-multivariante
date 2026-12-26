@@ -47,7 +47,7 @@ $T$ es la dispersión **total**, $W$ la de **dentro** (*within*) y $B$ la de **e
 
 **Lema 10.2** (Huygens matricial). $T=B+W$.
 
-**Demostración · [Lema 10.2](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-huygens).** Para $i$ en el grupo $k$, $z_i-g=(z_i-g_k)+(g_k-g)$. Al desarrollar el producto exterior aparecen $(z_i-g_k)(z_i-g_k)^\top$, $(g_k-g)(g_k-g)^\top$ y dos términos cruzados. Al sumar sobre $i\in k$ los cruzados valen $\bigl(\sum_{i\in k}(z_i-g_k)\bigr)(g_k-g)^\top$ y su transpuesta, y $\sum_{i\in k}(z_i-g_k)=0$ por definición de $g_k$. Quedan $W$ y $\sum_kn_k(g_k-g)(g_k-g)^\top=B$. $\blacksquare$
+**Demostración · [Lema 10.2](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-huygens).** Para $i$ en el grupo $k$, $z_i-g=(z_i-g_k)+(g_k-g)$. Al desarrollar el producto exterior aparecen $(z_i-g_k)(z_i-g_k)^\top$, $(g_k-g)(g_k-g)^\top$ y dos términos cruzados. Al sumar sobre $i\in k$ los cruzados valen $\bigl(\sum_{i\in k}(z_i-g_k)\bigr)(g_k-g)^\top$ y su transpuesta, y $\sum_{i\in k}(z_i-g_k)=0$ por definición de $g_k$. Quedan $W$ y $\sum_kn_k(g_k-g)(g_k-g)^\top=B$.
 
 ∎
 
@@ -69,7 +69,7 @@ $$
 J(u)=\frac{v^\top\,(W^{-1/2}BW^{-1/2})\,v}{v^\top v}=\frac{v^\top Cv}{v^\top v},\qquad C=W^{-1/2}BW^{-1/2}.
 $$
 
-$C$ es simétrica y semidefinida positiva ($v^\top Cv=(W^{-1/2}v)^\top B(W^{-1/2}v)\ge0$ porque $B$ lo es). Por el teorema espectral, $C=\sum_k\lambda_ke_ke_k^\top$ con $e_k$ ortonormales y $\lambda_1\ge\lambda_2\ge\dots\ge0$; escribiendo $v=\sum_kc_ke_k$, $J=\sum_k\lambda_kc_k^2/\sum_kc_k^2\le\lambda_1$, con igualdad si y solo si $v$ está en el espacio propio de $\lambda_1$. Entre los $v$ ortogonales a $e_1,\dots,e_{j-1}$ el máximo es igual de directo: $\lambda_j$ en $e_j$. Volviendo a $u_k=W^{-1/2}e_k$: $W^{-1}Bu_k=W^{-1/2}\,C\,e_k=\lambda_ku_k$, así que los $\lambda_k$ son los valores propios de $W^{-1}B$ y los $u_k$ sus vectores propios, y $e_j\perp e_k$ es $u_j^\top Wu_k=0$. $\blacksquare$
+$C$ es simétrica y semidefinida positiva ($v^\top Cv=(W^{-1/2}v)^\top B(W^{-1/2}v)\ge0$ porque $B$ lo es). Por el teorema espectral, $C=\sum_k\lambda_ke_ke_k^\top$ con $e_k$ ortonormales y $\lambda_1\ge\lambda_2\ge\dots\ge0$; escribiendo $v=\sum_kc_ke_k$, $J=\sum_k\lambda_kc_k^2/\sum_kc_k^2\le\lambda_1$, con igualdad si y solo si $v$ está en el espacio propio de $\lambda_1$. Entre los $v$ ortogonales a $e_1,\dots,e_{j-1}$ el máximo es igual de directo: $\lambda_j$ en $e_j$. Volviendo a $u_k=W^{-1/2}e_k$: $W^{-1}Bu_k=W^{-1/2}\,C\,e_k=\lambda_ku_k$, así que los $\lambda_k$ son los valores propios de $W^{-1}B$ y los $u_k$ sus vectores propios, y $e_j\perp e_k$ es $u_j^\top Wu_k=0$.
 
 ∎
 
@@ -95,7 +95,7 @@ $$
 B=n_1\frac{n_2^2}{n^2}dd^\top+n_2\frac{n_1^2}{n^2}dd^\top=\frac{n_1n_2(n_2+n_1)}{n^2}dd^\top=\frac{n_1n_2}{n}dd^\top .
 $$
 
-Para cualquier $u$, $W^{-1}Bu=\frac{n_1n_2}{n}(d^\top u)\,W^{-1}d$: la imagen está siempre en la recta generada por $W^{-1}d$, de modo que un vector propio con valor propio no nulo es múltiplo de $W^{-1}d$. Al aplicarlo a $u=W^{-1}d$ se obtiene $\frac{n_1n_2}{n}(d^\top W^{-1}d)\,W^{-1}d$: el valor propio es el escrito. $\blacksquare$
+Para cualquier $u$, $W^{-1}Bu=\frac{n_1n_2}{n}(d^\top u)\,W^{-1}d$: la imagen está siempre en la recta generada por $W^{-1}d$, de modo que un vector propio con valor propio no nulo es múltiplo de $W^{-1}d$. Al aplicarlo a $u=W^{-1}d$ se obtiene $\frac{n_1n_2}{n}(d^\top W^{-1}d)\,W^{-1}d$: el valor propio es el escrito.
 
 ∎
 
@@ -113,7 +113,7 @@ Con $K$ grupos hay más de una dirección útil, los **ejes canónicos** (*canon
 
 **Proposición 10.6** (los ejes canónicos). (a) $W^{-1}B$ tiene a lo más $r=\min(p,K-1)$ valores propios positivos; los demás son cero. (b) Las variables canónicas $s_k=u_k^\top(z-g)$ no tienen correlación dentro de los grupos: $u_j^\top Wu_k=0$ si $j\ne k$; con $u_k^\top Wu_k=n-K$ tienen varianza de dentro 1. (c) $\prod_k(1+\lambda_k)=\det T/\det W$.
 
-**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-ejes).** (a) La suma $\sum_kn_k(g_k-g)=0$ (porque $\sum_kn_kg_k=ng$) dice que los $K$ vectores $g_k-g$ son linealmente dependientes: generan un subespacio de dimensión a lo más $K-1$. $B=\sum_kn_k(g_k-g)(g_k-g)^\top$ tiene su imagen en ese subespacio, así que $\operatorname{rango}B\le K-1$; también $\le p$. Los valores propios positivos de $W^{-1}B$ son los de $C=W^{-1/2}BW^{-1/2}$, que tiene el mismo rango que $B$. (b) Es la ortogonalidad $e_j^\top e_k=0$ de la demostración de Fisher, escrita en $u$; la normalización $u_k^\top Wu_k=n-K$ se elige para que la covarianza de dentro estimada, $W/(n-K)$, sea 1. (c) $T=B+W=W^{1/2}(I+C)W^{1/2}$, de donde $\det T=\det W\cdot\det(I+C)=\det W\prod_k(1+\lambda_k)$. $\blacksquare$
+**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-ejes).** (a) La suma $\sum_kn_k(g_k-g)=0$ (porque $\sum_kn_kg_k=ng$) dice que los $K$ vectores $g_k-g$ son linealmente dependientes: generan un subespacio de dimensión a lo más $K-1$. $B=\sum_kn_k(g_k-g)(g_k-g)^\top$ tiene su imagen en ese subespacio, así que $\operatorname{rango}B\le K-1$; también $\le p$. Los valores propios positivos de $W^{-1}B$ son los de $C=W^{-1/2}BW^{-1/2}$, que tiene el mismo rango que $B$. (b) Es la ortogonalidad $e_j^\top e_k=0$ de la demostración de Fisher, escrita en $u$; la normalización $u_k^\top Wu_k=n-K$ se elige para que la covarianza de dentro estimada, $W/(n-K)$, sea 1. (c) $T=B+W=W^{1/2}(I+C)W^{1/2}$, de donde $\det T=\det W\cdot\det(I+C)=\det W\prod_k(1+\lambda_k)$.
 
 ∎
 
@@ -133,7 +133,7 @@ La proposición siguiente justifica pasar del espacio de 15 dimensiones al plano
 
 **Proposición 10.7** (clasificar en el plano canónico). Con probabilidades a priori iguales, asignar $z$ al grupo de centro más cercano en la distancia de Mahalanobis de $W$ da el mismo resultado que asignarlo al centro más cercano en el espacio de las $r$ variables canónicas con la distancia euclídea.
 
-**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-reduccion).** En las coordenadas blanqueadas $\tilde z=W^{-1/2}z$ la distancia de Mahalanobis es la euclídea. Los vectores $\tilde g_k-\tilde g$ generan el subespacio $H$ de dimensión $r$ donde viven las diferencias entre centros, y los vectores propios $e_1,\dots,e_r$ de $C$ con valor propio positivo son una base ortonormal de $H$ (porque $C$ es la dispersión entre grupos de los datos blanqueados). Descompón $\tilde z-\tilde g=h+h^\perp$ con $h\in H$ y $h^\perp\perp H$. Para cada grupo, $\|\tilde z-\tilde g_k\|^2=\|h-(\tilde g_k-\tilde g)\|^2+\|h^\perp\|^2$ porque $\tilde g_k-\tilde g\in H$; el segundo sumando es el mismo para todos los grupos. Comparar las distancias a los centros es comparar el primer sumando, que usa solo las coordenadas $e_j^\top(\tilde z-\tilde g)$, $j\le r$: las variables canónicas. $\blacksquare$
+**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-reduccion).** En las coordenadas blanqueadas $\tilde z=W^{-1/2}z$ la distancia de Mahalanobis es la euclídea. Los vectores $\tilde g_k-\tilde g$ generan el subespacio $H$ de dimensión $r$ donde viven las diferencias entre centros, y los vectores propios $e_1,\dots,e_r$ de $C$ con valor propio positivo son una base ortonormal de $H$ (porque $C$ es la dispersión entre grupos de los datos blanqueados). Descompón $\tilde z-\tilde g=h+h^\perp$ con $h\in H$ y $h^\perp\perp H$. Para cada grupo, $\|\tilde z-\tilde g_k\|^2=\|h-(\tilde g_k-\tilde g)\|^2+\|h^\perp\|^2$ porque $\tilde g_k-\tilde g\in H$; el segundo sumando es el mismo para todos los grupos. Comparar las distancias a los centros es comparar el primer sumando, que usa solo las coordenadas $e_j^\top(\tilde z-\tilde g)$, $j\le r$: las variables canónicas.
 
 ∎
 
@@ -151,7 +151,7 @@ $$
 
 es decir, al grupo 1 si y solo si $(\mu_1-\mu_2)^\top\Sigma^{-1}\bigl(x-\tfrac{\mu_1+\mu_2}2\bigr)>\ln(\pi_2/\pi_1)$. Es una **regla lineal** en $x$.
 
-**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-regla).** La probabilidad a posteriori de $k$ es proporcional a $\pi_kf_k(x)$, y la regla de Bayes escoge el $k$ que la maximiza. Tomando logaritmo, $\ln\pi_kf_k(x)=\ln\pi_k-\tfrac p2\ln2\pi-\tfrac12\ln\det\Sigma-\tfrac12(x-\mu_k)^\top\Sigma^{-1}(x-\mu_k)$, y los términos que no dependen de $k$ no cuentan. Al desarrollar el cuadrado, $-\tfrac12x^\top\Sigma^{-1}x$ tampoco depende de $k$ (porque $\Sigma$ es **la misma**), y queda $\delta_k(x)$ salvo constantes. La diferencia es $\delta_1-\delta_2=(\mu_1-\mu_2)^\top\Sigma^{-1}x-\tfrac12(\mu_1^\top\Sigma^{-1}\mu_1-\mu_2^\top\Sigma^{-1}\mu_2)+\ln\frac{\pi_1}{\pi_2}$ y, como $\mu_1^\top\Sigma^{-1}\mu_1-\mu_2^\top\Sigma^{-1}\mu_2=(\mu_1-\mu_2)^\top\Sigma^{-1}(\mu_1+\mu_2)$, es positiva si y solo si se cumple la desigualdad enunciada. $\blacksquare$
+**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-regla).** La probabilidad a posteriori de $k$ es proporcional a $\pi_kf_k(x)$, y la regla de Bayes escoge el $k$ que la maximiza. Tomando logaritmo, $\ln\pi_kf_k(x)=\ln\pi_k-\tfrac p2\ln2\pi-\tfrac12\ln\det\Sigma-\tfrac12(x-\mu_k)^\top\Sigma^{-1}(x-\mu_k)$, y los términos que no dependen de $k$ no cuentan. Al desarrollar el cuadrado, $-\tfrac12x^\top\Sigma^{-1}x$ tampoco depende de $k$ (porque $\Sigma$ es **la misma**), y queda $\delta_k(x)$ salvo constantes. La diferencia es $\delta_1-\delta_2=(\mu_1-\mu_2)^\top\Sigma^{-1}x-\tfrac12(\mu_1^\top\Sigma^{-1}\mu_1-\mu_2^\top\Sigma^{-1}\mu_2)+\ln\frac{\pi_1}{\pi_2}$ y, como $\mu_1^\top\Sigma^{-1}\mu_1-\mu_2^\top\Sigma^{-1}\mu_2=(\mu_1-\mu_2)^\top\Sigma^{-1}(\mu_1+\mu_2)$, es positiva si y solo si se cumple la desigualdad enunciada.
 
 ∎
 
@@ -161,7 +161,7 @@ La conexión con Fisher es inmediata: al estimar con la muestra ($\mu_k$ por $g_
 
 **Proposición 10.9** (el error de la regla lineal). Con probabilidades iguales y $\Delta^2=(\mu_1-\mu_2)^\top\Sigma^{-1}(\mu_1-\mu_2)$ (el cuadrado de la distancia de Mahalanobis entre los centros), la probabilidad de error de la regla de Bayes es $\Phi(-\Delta/2)$, con $\Phi$ la función de distribución de la normal estándar.
 
-**Demostración · [Proposición 10.9](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-error).** Sea $s(x)=(\mu_1-\mu_2)^\top\Sigma^{-1}(x-\tfrac{\mu_1+\mu_2}2)$, que es lineal en $x$. Si $x\sim N(\mu_1,\Sigma)$, $s$ es normal con media $(\mu_1-\mu_2)^\top\Sigma^{-1}\tfrac{\mu_1-\mu_2}2=\Delta^2/2$ y varianza $(\mu_1-\mu_2)^\top\Sigma^{-1}\Sigma\Sigma^{-1}(\mu_1-\mu_2)=\Delta^2$. Se clasifica mal al grupo 1 cuando $s<0$: $P=\Phi\bigl(\frac{0-\Delta^2/2}{\Delta}\bigr)=\Phi(-\Delta/2)$. Por simetría el error del grupo 2 es el mismo. $\blacksquare$
+**Demostración · [Proposición 10.9](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-error).** Sea $s(x)=(\mu_1-\mu_2)^\top\Sigma^{-1}(x-\tfrac{\mu_1+\mu_2}2)$, que es lineal en $x$. Si $x\sim N(\mu_1,\Sigma)$, $s$ es normal con media $(\mu_1-\mu_2)^\top\Sigma^{-1}\tfrac{\mu_1-\mu_2}2=\Delta^2/2$ y varianza $(\mu_1-\mu_2)^\top\Sigma^{-1}\Sigma\Sigma^{-1}(\mu_1-\mu_2)=\Delta^2$. Se clasifica mal al grupo 1 cuando $s<0$: $P=\Phi\bigl(\frac{0-\Delta^2/2}{\Delta}\bigr)=\Phi(-\Delta/2)$. Por simetría el error del grupo 2 es el mismo.
 
 ∎
 

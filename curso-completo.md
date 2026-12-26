@@ -385,7 +385,7 @@ Con $M=I$ es la euclídea. Con $M=\operatorname{diag}(1/s_1^2,\dots,1/s_p^2)$, d
 
 **Proposición 1.4** (la distancia ponderada es una distancia). Si $M$ es simétrica y definida positiva, $d_M$ cumple las tres condiciones de la distancia.
 
-**Demostración · [Proposición 1.4](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#mv01-prop-dM).** Por el teorema espectral, $M=Q\Lambda Q^\top$ con $Q$ ortogonal y $\Lambda=\operatorname{diag}(\mu_1,\dots,\mu_p)$, $\mu_k>0$. Sea $A=Q\Lambda^{1/2}Q^\top$, simétrica e invertible, con $A^\top A=A^2=M$. Entonces $d_M(x,y)^2=(x-y)^\top A^\top A(x-y)=\|A(x-y)\|^2$: la distancia ponderada es la euclídea de las imágenes por $A$, $d_M(x,y)=\|Ax-Ay\|$. Las tres condiciones se heredan de la norma euclídea. (1) $\|A(x-y)\|=0$ si y solo si $A(x-y)=0$, y como $A$ es invertible, si y solo si $x=y$. (2) $\|A(y-x)\|=\|-A(x-y)\|=\|A(x-y)\|$. (3) Por la desigualdad triangular de la norma, $\|A(x-z)\|=\|A(x-y)+A(y-z)\|\le\|A(x-y)\|+\|A(y-z)\|$. $\blacksquare$
+**Demostración · [Proposición 1.4](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#mv01-prop-dM).** Por el teorema espectral, $M=Q\Lambda Q^\top$ con $Q$ ortogonal y $\Lambda=\operatorname{diag}(\mu_1,\dots,\mu_p)$, $\mu_k>0$. Sea $A=Q\Lambda^{1/2}Q^\top$, simétrica e invertible, con $A^\top A=A^2=M$. Entonces $d_M(x,y)^2=(x-y)^\top A^\top A(x-y)=\|A(x-y)\|^2$: la distancia ponderada es la euclídea de las imágenes por $A$, $d_M(x,y)=\|Ax-Ay\|$. Las tres condiciones se heredan de la norma euclídea. (1) $\|A(x-y)\|=0$ si y solo si $A(x-y)=0$, y como $A$ es invertible, si y solo si $x=y$. (2) $\|A(y-x)\|=\|-A(x-y)\|=\|A(x-y)\|$. (3) Por la desigualdad triangular de la norma, $\|A(x-z)\|=\|A(x-y)+A(y-z)\|\le\|A(x-y)\|+\|A(y-z)\|$.
 
 ∎
 
@@ -405,7 +405,7 @@ Con datos se usa la matriz $S$ de covarianzas de la tabla; en este curso se calc
 
 **Teorema 1.6** (Mahalanobis es una distancia, y es la euclídea de la nube blanqueada). Si $\Sigma$ es simétrica y definida positiva, $d_\Sigma$ es una distancia, y es la distancia euclídea entre las variables transformadas $w=\Sigma^{-1/2}(x-\mu)$, que tienen covarianza la identidad.
 
-**Demostración · [Teorema 1.6](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#mv01-teo-mahal).** $\Sigma^{-1}$ es simétrica y definida positiva (sus valores propios son los inversos de los de $\Sigma$), así que $d_\Sigma=d_M$ con $M=\Sigma^{-1}$ y la proposición anterior da que es una distancia, con $A=\Sigma^{-1/2}=Q\Lambda^{-1/2}Q^\top$ si $\Sigma=Q\Lambda Q^\top$. Para la segunda parte: si $x$ tiene covarianza $\Sigma$, $w=\Sigma^{-1/2}(x-\mu)$ tiene covarianza $\Sigma^{-1/2}\Sigma\Sigma^{-1/2}=I$ (el cap. [3](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html) demuestra cómo se transforma una covarianza), y $\|w_x-w_y\|^2=(x-y)^\top\Sigma^{-1/2}\Sigma^{-1/2}(x-y)=d_\Sigma(x,y)^2$. $\blacksquare$
+**Demostración · [Teorema 1.6](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#mv01-teo-mahal).** $\Sigma^{-1}$ es simétrica y definida positiva (sus valores propios son los inversos de los de $\Sigma$), así que $d_\Sigma=d_M$ con $M=\Sigma^{-1}$ y la proposición anterior da que es una distancia, con $A=\Sigma^{-1/2}=Q\Lambda^{-1/2}Q^\top$ si $\Sigma=Q\Lambda Q^\top$. Para la segunda parte: si $x$ tiene covarianza $\Sigma$, $w=\Sigma^{-1/2}(x-\mu)$ tiene covarianza $\Sigma^{-1/2}\Sigma\Sigma^{-1/2}=I$ (el cap. [3](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html) demuestra cómo se transforma una covarianza), y $\|w_x-w_y\|^2=(x-y)^\top\Sigma^{-1/2}\Sigma^{-1/2}(x-y)=d_\Sigma(x,y)^2$.
 
 ∎
 
@@ -433,7 +433,7 @@ $$
 
 **Proposición 1.7** (la distancia χ² es una euclídea ponderada). La distancia χ² entre las filas $i$ e $i'$ es la distancia euclídea ponderada $d_M$ entre sus perfiles con $M=\operatorname{diag}(1/f_{\cdot 1},\dots,1/f_{\cdot J})$. En particular es una distancia entre perfiles, y es la euclídea ordinaria entre los puntos $y_i=\big(f_{ij}/(f_{i\cdot}\sqrt{f_{\cdot j}})\big)_j$.
 
-**Demostración · [Proposición 1.7](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#mv01-prop-chi2).** Si $p_i$ es el perfil fila, [(1.3)](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#eq:mv01-chi2) dice $d^2_{\chi^2}(i,i')=(p_i-p_{i'})^\top M(p_i-p_{i'})$ con $M$ diagonal, definida positiva porque todas las masas $f_{\cdot j}$ son positivas (una columna con total cero se quita de la tabla). Por [Proposición 1.4](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#mv01-prop-dM), es una distancia entre perfiles. Con $y_{ij}=p_{ij}/\sqrt{f_{\cdot j}}$ resulta $\sum_j(y_{ij}-y_{i'j})^2=\sum_j(p_{ij}-p_{i'j})^2/f_{\cdot j}$, que es [(1.3)](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#eq:mv01-chi2). $\blacksquare$
+**Demostración · [Proposición 1.7](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#mv01-prop-chi2).** Si $p_i$ es el perfil fila, [(1.3)](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#eq:mv01-chi2) dice $d^2_{\chi^2}(i,i')=(p_i-p_{i'})^\top M(p_i-p_{i'})$ con $M$ diagonal, definida positiva porque todas las masas $f_{\cdot j}$ son positivas (una columna con total cero se quita de la tabla). Por [Proposición 1.4](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#mv01-prop-dM), es una distancia entre perfiles. Con $y_{ij}=p_{ij}/\sqrt{f_{\cdot j}}$ resulta $\sum_j(y_{ij}-y_{i'j})^2=\sum_j(p_{ij}-p_{i'j})^2/f_{\cdot j}$, que es [(1.3)](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#eq:mv01-chi2).
 
 ∎
 
@@ -558,7 +558,7 @@ La mayoría de los métodos empieza por **centrar** la tabla, restar a cada colu
 
 **Proposición 1.8** (centrar es proyectar). Sea $\mathbf 1\in\mathbb R^n$ el vector de unos y $J=I-\frac1n\mathbf 1\mathbf 1^\top$. Entonces: (a) $Jx=x-\bar x\,\mathbf 1$, donde $\bar x=\frac1n\mathbf 1^\top x$; (b) $J^\top=J$ y $J^2=J$, es decir, $J$ es la **proyección ortogonal** sobre $\mathbf 1^\perp=\{v:\mathbf 1^\top v=0\}$; (c) $J\mathbf 1=0$ y $\operatorname{tr}J=n-1$; (d) la matriz de covarianzas con $n$ en el denominador es $S=\frac1nX^\top JX=\frac1n(JX)^\top(JX)$.
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#mv01-prop-centrar).** (a) $\frac1n\mathbf 1\mathbf 1^\top x=\frac1n(\mathbf 1^\top x)\mathbf 1=\bar x\mathbf 1$. (b) $J^\top=I-\frac1n(\mathbf 1\mathbf 1^\top)^\top=J$. Además $J^2=I-\frac2n\mathbf 1\mathbf 1^\top+\frac1{n^2}\mathbf 1(\mathbf 1^\top\mathbf 1)\mathbf 1^\top=I-\frac2n\mathbf 1\mathbf 1^\top+\frac1n\mathbf 1\mathbf 1^\top=J$, porque $\mathbf 1^\top\mathbf 1=n$. Una matriz simétrica e idempotente es una proyección ortogonal sobre su imagen; la imagen de $J$ es $\mathbf 1^\perp$, pues $\mathbf 1^\top Jx=\mathbf 1^\top x-\mathbf 1^\top x=0$ para todo $x$ y, si $\mathbf 1^\top v=0$, $Jv=v$. (c) $J\mathbf 1=\mathbf 1-\mathbf 1=0$, y $\operatorname{tr}J=n-\frac1n\operatorname{tr}(\mathbf 1\mathbf 1^\top)=n-1$. (d) Por (a), la columna $j$ de $JX$ es $x^j-\bar x_j\mathbf 1$, y por (b), $(JX)^\top(JX)=X^\top J^\top JX=X^\top JX$; el elemento $(j,k)$ de $\frac1n X^\top JX$ es $\frac1n\sum_i(x_{ij}-\bar x_j)(x_{ik}-\bar x_k)$, la covarianza. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-multivariante/01-tablas-y-distancias.html#mv01-prop-centrar).** (a) $\frac1n\mathbf 1\mathbf 1^\top x=\frac1n(\mathbf 1^\top x)\mathbf 1=\bar x\mathbf 1$. (b) $J^\top=I-\frac1n(\mathbf 1\mathbf 1^\top)^\top=J$. Además $J^2=I-\frac2n\mathbf 1\mathbf 1^\top+\frac1{n^2}\mathbf 1(\mathbf 1^\top\mathbf 1)\mathbf 1^\top=I-\frac2n\mathbf 1\mathbf 1^\top+\frac1n\mathbf 1\mathbf 1^\top=J$, porque $\mathbf 1^\top\mathbf 1=n$. Una matriz simétrica e idempotente es una proyección ortogonal sobre su imagen; la imagen de $J$ es $\mathbf 1^\perp$, pues $\mathbf 1^\top Jx=\mathbf 1^\top x-\mathbf 1^\top x=0$ para todo $x$ y, si $\mathbf 1^\top v=0$, $Jv=v$. (c) $J\mathbf 1=\mathbf 1-\mathbf 1=0$, y $\operatorname{tr}J=n-\frac1n\operatorname{tr}(\mathbf 1\mathbf 1^\top)=n-1$. (d) Por (a), la columna $j$ de $JX$ es $x^j-\bar x_j\mathbf 1$, y por (b), $(JX)^\top(JX)=X^\top J^\top JX=X^\top JX$; el elemento $(j,k)$ de $\frac1n X^\top JX$ es $\frac1n\sum_i(x_{ij}-\bar x_j)(x_{ik}-\bar x_k)$, la covarianza.
 
 ∎
 
@@ -1125,13 +1125,13 @@ Un **grupo** (*group*) $G$ es un conjunto con una operación asociativa, un elem
 
 **Proposición 3.2** (las órbitas parten el conjunto). La relación $x\sim y$ si $y=g\cdot x$ para algún $g\in G$ es de equivalencia, y sus clases son las órbitas. En consecuencia, $E$ es la unión disjunta de las órbitas.
 
-**Demostración · [Proposición 3.2](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-orbitas).** Es reflexiva, porque $x=e\cdot x$. Es simétrica: si $y=g\cdot x$, entonces $g^{-1}\cdot y=g^{-1}\cdot(g\cdot x)=(g^{-1}g)\cdot x=x$. Es transitiva: si $y=g\cdot x$ y $z=h\cdot y$, entonces $z=(hg)\cdot x$. La clase de $x$ es $\{y: y\sim x\}=G\cdot x$. Dos clases de equivalencia o son iguales o son disjuntas. $\blacksquare$
+**Demostración · [Proposición 3.2](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-orbitas).** Es reflexiva, porque $x=e\cdot x$. Es simétrica: si $y=g\cdot x$, entonces $g^{-1}\cdot y=g^{-1}\cdot(g\cdot x)=(g^{-1}g)\cdot x=x$. Es transitiva: si $y=g\cdot x$ y $z=h\cdot y$, entonces $z=(hg)\cdot x$. La clase de $x$ es $\{y: y\sim x\}=G\cdot x$. Dos clases de equivalencia o son iguales o son disjuntas.
 
 ∎
 
 **Teorema 3.3** (órbita y estabilizador). Si $G$ es finito, para todo $x\in E$ se cumple $|G|=|G\cdot x|\cdot|G_x|$.
 
-**Demostración · [Teorema 3.3](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-orbita-estab).** La idea: la aplicación $g\mapsto g\cdot x$ cubre la órbita, y las veces que cubre cada punto son siempre las mismas. Es sobreyectiva por definición de órbita. Además, $g\cdot x=h\cdot x$ equivale a $h^{-1}g\cdot x=x$, es decir, a $h^{-1}g\in G_x$, o a $g\in hG_x$. Así, la preimagen de $h\cdot x$ es la clase lateral $hG_x$, que tiene $|G_x|$ elementos para todo punto de la órbita. $|G|$ es la suma, sobre los puntos de la órbita, de $|G_x|$. $\blacksquare$
+**Demostración · [Teorema 3.3](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-orbita-estab).** La idea: la aplicación $g\mapsto g\cdot x$ cubre la órbita, y las veces que cubre cada punto son siempre las mismas. Es sobreyectiva por definición de órbita. Además, $g\cdot x=h\cdot x$ equivale a $h^{-1}g\cdot x=x$, es decir, a $h^{-1}g\in G_x$, o a $g\in hG_x$. Así, la preimagen de $h\cdot x$ es la clase lateral $hG_x$, que tiene $|G_x|$ elementos para todo punto de la órbita. $|G|$ es la suma, sobre los puntos de la órbita, de $|G_x|$.
 
 ∎
 
@@ -1149,13 +1149,13 @@ que es lo que ocurre cuando se vuelven a medir las variables en otras unidades, 
 
 **Proposición 3.4** (la órbita afín es un subespacio de Rⁿ). Sea $Y=(I-\frac1n\mathbf 1\mathbf 1^\top)X$ la tabla centrada, de rango $p$ (columnas linealmente independientes). Otra tabla $X'$, de rango $p$ tras centrarla, está en la órbita afín de $X$ si y solo si las columnas de $Y$ y de $Y'$ generan el mismo subespacio de $\mathbb R^n$. Por tanto, las órbitas afines de nubes con $n$ puntos y $p$ variables corresponden a los subespacios de dimensión $p$ contenidos en $\mathbf 1^\perp\subset\mathbb R^n$.
 
-**Demostración · [Proposición 3.4](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-orbita-afin).** Centrar anula $\mathbf 1b^\top$ y deja $Y'=YA^\top$ si $X'=XA^\top+\mathbf 1b^\top$. Entonces las columnas de $Y'$ son combinaciones de las de $Y$ y, como $A$ es invertible, generan lo mismo. Recíprocamente, si $\operatorname{col}(Y')=\operatorname{col}(Y)$, cada columna de $Y'$ es combinación lineal de las de $Y$, o sea $Y'=YB$ para una matriz $B$ de $p\times p$; por rango, $B$ es invertible. Con $A^\top=B$ y $b=\bar x'-A\bar x$ (las medias), $X'=XA^\top+\mathbf 1b^\top$. $\blacksquare$
+**Demostración · [Proposición 3.4](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-orbita-afin).** Centrar anula $\mathbf 1b^\top$ y deja $Y'=YA^\top$ si $X'=XA^\top+\mathbf 1b^\top$. Entonces las columnas de $Y'$ son combinaciones de las de $Y$ y, como $A$ es invertible, generan lo mismo. Recíprocamente, si $\operatorname{col}(Y')=\operatorname{col}(Y)$, cada columna de $Y'$ es combinación lineal de las de $Y$, o sea $Y'=YB$ para una matriz $B$ de $p\times p$; por rango, $B$ es invertible. Con $A^\top=B$ y $b=\bar x'-A\bar x$ (las medias), $X'=XA^\top+\mathbf 1b^\top$.
 
 ∎
 
 **Corolario 3.5**. Sea $H=Y(Y^\top Y)^{-1}Y^\top$ la matriz de proyección sobre $\operatorname{col}(Y)$, con entradas $h_{ij}$. La distancia de Mahalanobis entre los individuos $i$ y $j$ (con $S=Y^\top Y/n$) cumple $d_M^2(i,j)=n\,(h_{ii}+h_{jj}-2h_{ij})$. En particular **solo depende de la órbita** de la nube.
 
-**Demostración · [Corolario 3.5](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-sombrero).** Con $y_i^\top$ la fila $i$ de $Y$, $h_{ij}=y_i^\top(Y^\top Y)^{-1}y_j$. Entonces $d_M^2(i,j)=(y_i-y_j)^\top S^{-1}(y_i-y_j)=n\,(y_i-y_j)^\top(Y^\top Y)^{-1}(y_i-y_j)$, y al desarrollar el producto salen $h_{ii}+h_{jj}-2h_{ij}$. $H$ depende solo del subespacio $\operatorname{col}(Y)$ y no de la base que lo genera. $\blacksquare$
+**Demostración · [Corolario 3.5](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-sombrero).** Con $y_i^\top$ la fila $i$ de $Y$, $h_{ij}=y_i^\top(Y^\top Y)^{-1}y_j$. Entonces $d_M^2(i,j)=(y_i-y_j)^\top S^{-1}(y_i-y_j)=n\,(y_i-y_j)^\top(Y^\top Y)^{-1}(y_i-y_j)$, y al desarrollar el producto salen $h_{ii}+h_{jj}-2h_{ij}$. $H$ depende solo del subespacio $\operatorname{col}(Y)$ y no de la base que lo genera.
 
 ∎
 
@@ -1177,7 +1177,7 @@ El grupo afín tiene además una propiedad estadística notable. Una métrica es
 
 **Proposición 3.7** (el espacio de las métricas es GL(p)/O(p)). El grupo $GL(p)$ actúa sobre las matrices simétricas definidas positivas de $p\times p$ por $A\cdot M=A^{-\top}MA^{-1}$. La acción es transitiva (hay una sola órbita) y el estabilizador de la identidad es el grupo ortogonal $O(p)=\{Q: Q^\top Q=I\}$. Así, el conjunto de las métricas se identifica con el cociente $GL(p)/O(p)$, de dimensión $p^2-\frac{p(p-1)}2=\frac{p(p+1)}2$.
 
-**Demostración · [Proposición 3.7](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-metricas).** Es una acción: $(AB)\cdot M=(AB)^{-\top}M(AB)^{-1}=A^{-\top}(B^{-\top}MB^{-1})A^{-1}$. Es transitiva: toda $M$ simétrica definida positiva se factoriza como $M=C^\top C$ con $C$ invertible (factorización de Cholesky, *Cholesky decomposition*, o raíz cuadrada); con $A=C^{-1}$ se tiene $A\cdot I=A^{-\top}A^{-1}=C^\top C=M$. El estabilizador de $I$ es el de las $A$ con $A^{-\top}A^{-1}=I$, o sea $(A A^\top)^{-1}=I$, es decir $AA^\top=I$: las matrices ortogonales. La dimensión sale de $\dim GL(p)=p^2$ y $\dim O(p)=p(p-1)/2$. $\blacksquare$
+**Demostración · [Proposición 3.7](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-metricas).** Es una acción: $(AB)\cdot M=(AB)^{-\top}M(AB)^{-1}=A^{-\top}(B^{-\top}MB^{-1})A^{-1}$. Es transitiva: toda $M$ simétrica definida positiva se factoriza como $M=C^\top C$ con $C$ invertible (factorización de Cholesky, *Cholesky decomposition*, o raíz cuadrada); con $A=C^{-1}$ se tiene $A\cdot I=A^{-\top}A^{-1}=C^\top C=M$. El estabilizador de $I$ es el de las $A$ con $A^{-\top}A^{-1}=I$, o sea $(A A^\top)^{-1}=I$, es decir $AA^\top=I$: las matrices ortogonales. La dimensión sale de $\dim GL(p)=p^2$ y $\dim O(p)=p(p-1)/2$.
 
 ∎
 
@@ -1233,7 +1233,7 @@ $$
 
 El desplazamiento $b$ no interviene. Si $A$ es invertible y $\Sigma$ también, $\Sigma'^{-1}=A^{-\top}\Sigma^{-1}A^{-1}$.
 
-**Demostración · [Teorema 3.8](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-covarianza).** Por linealidad de la media, $g'=\sum d_i(Ax_i+b)=Ag+b$. Entonces $x_i'-g'=A(x_i-g)$, y la tabla centrada nueva es $Y'=YA^\top$. Por definición, $\Sigma'=\frac1n{Y'}^\top Y'=\frac1nAY^\top YA^\top=A\Sigma A^\top$. La inversa sale de $(A\Sigma A^\top)^{-1}=A^{-\top}\Sigma^{-1}A^{-1}$, que existe cuando $A$ y $\Sigma$ son invertibles. $\blacksquare$
+**Demostración · [Teorema 3.8](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-covarianza).** Por linealidad de la media, $g'=\sum d_i(Ax_i+b)=Ag+b$. Entonces $x_i'-g'=A(x_i-g)$, y la tabla centrada nueva es $Y'=YA^\top$. Por definición, $\Sigma'=\frac1n{Y'}^\top Y'=\frac1nAY^\top YA^\top=A\Sigma A^\top$. La inversa sale de $(A\Sigma A^\top)^{-1}=A^{-\top}\Sigma^{-1}A^{-1}$, que existe cuando $A$ y $\Sigma$ son invertibles.
 
 ∎
 
@@ -1245,7 +1245,7 @@ Con la nube de temperatura y mortalidad estandarizadas ($\rho=0{,}530$), estirar
 
 **Proposición 3.9** (la elipse de covarianza se manda a la elipse de covarianza). La transformación $x\mapsto Ax$ lleva la elipse $E_\Sigma=\{x: x^\top\Sigma^{-1}x\le c^2\}$ a $E_{A\Sigma A^\top}$. Si $A$ es ortogonal, los ejes de la elipse nueva son las imágenes de los de la vieja; en general no lo son.
 
-**Demostración · [Proposición 3.9](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-elipse).** Si $x'=Ax$, entonces $x'^\top(A\Sigma A^\top)^{-1}x'=x^\top A^\top A^{-\top}\Sigma^{-1}A^{-1}Ax=x^\top\Sigma^{-1}x$: $x\in E_\Sigma$ si y solo si $Ax\in E_{A\Sigma A^\top}$. Los ejes de la primera elipse son los vectores propios $u_k$ de $\Sigma$. Para saber si $Au_k$ es vector propio de la nueva, se calcula $(A\Sigma A^\top)(Au_k)=A\Sigma(A^\top A)u_k$. Si $A^\top A=I$ queda $A\Sigma u_k=\lambda_kAu_k$: sí lo es. Si $A^\top A\neq I$, aparece un factor $A^\top A$ entre $\Sigma$ y $u_k$ y en general el resultado no es un múltiplo de $Au_k$. En el ejemplo, la imagen del eje viejo forma $14{,}0^\circ$ con el eje horizontal y el eje de la elipse nueva forma $7{,}9^\circ$. $\blacksquare$
+**Demostración · [Proposición 3.9](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-elipse).** Si $x'=Ax$, entonces $x'^\top(A\Sigma A^\top)^{-1}x'=x^\top A^\top A^{-\top}\Sigma^{-1}A^{-1}Ax=x^\top\Sigma^{-1}x$: $x\in E_\Sigma$ si y solo si $Ax\in E_{A\Sigma A^\top}$. Los ejes de la primera elipse son los vectores propios $u_k$ de $\Sigma$. Para saber si $Au_k$ es vector propio de la nueva, se calcula $(A\Sigma A^\top)(Au_k)=A\Sigma(A^\top A)u_k$. Si $A^\top A=I$ queda $A\Sigma u_k=\lambda_kAu_k$: sí lo es. Si $A^\top A\neq I$, aparece un factor $A^\top A$ entre $\Sigma$ y $u_k$ y en general el resultado no es un múltiplo de $Au_k$. En el ejemplo, la imagen del eje viejo forma $14{,}0^\circ$ con el eje horizontal y el eje de la elipse nueva forma $7{,}9^\circ$.
 
 ∎
 
@@ -1281,7 +1281,7 @@ $$
 d_M'(x',y')^2=(x-y)^\top A^\top A^{-\top}\Sigma^{-1}A^{-1}A(x-y)=(x-y)^\top\Sigma^{-1}(x-y)=d_M(x,y)^2,
 $$
 
-porque $A^\top A^{-\top}=I$ y $A^{-1}A=I$. $\blacksquare$
+porque $A^\top A^{-\top}=I$ y $A^{-1}A=I$.
 
 ∎
 
@@ -1289,7 +1289,7 @@ Si $A$ **no** es invertible, la nube se aplasta sobre un subespacio, $\Sigma'=A\
 
 **Teorema 3.11** (la euclídea solo es invariante ante isometrías). Una matriz $A$ conserva la norma euclídea ($\|Ax\|=\|x\|$ para todo $x$) si y solo si $A^\top A=I$. Por tanto, la distancia euclídea es invariante ante $x\mapsto Ax+b$ si y solo si $A$ es ortogonal (rotaciones y reflexiones), con $b$ cualquiera.
 
-**Demostración · [Teorema 3.11](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-euclidea).** Si $A^\top A=I$, $\|Ax\|^2=x^\top A^\top Ax=\|x\|^2$. Recíprocamente, si $\|Ax\|^2=\|x\|^2$ para todo $x$, con $B=A^\top A-I$ simétrica se tiene $x^\top Bx=0$ para todo $x$. Aplicado a $x=e_i$ da $B_{ii}=0$; aplicado a $e_i+e_j$ da $B_{ii}+2B_{ij}+B_{jj}=0$, o sea $B_{ij}=0$. Entonces $B=0$. La distancia entre $Ax+b$ y $Ay+b$ es $\|A(x-y)\|$, que vale $\|x-y\|$ para todo par si y solo si $A$ conserva normas. $\blacksquare$
+**Demostración · [Teorema 3.11](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-euclidea).** Si $A^\top A=I$, $\|Ax\|^2=x^\top A^\top Ax=\|x\|^2$. Recíprocamente, si $\|Ax\|^2=\|x\|^2$ para todo $x$, con $B=A^\top A-I$ simétrica se tiene $x^\top Bx=0$ para todo $x$. Aplicado a $x=e_i$ da $B_{ii}=0$; aplicado a $e_i+e_j$ da $B_{ii}+2B_{ij}+B_{jj}=0$, o sea $B_{ij}=0$. Entonces $B=0$. La distancia entre $Ax+b$ y $Ay+b$ es $\|A(x-y)\|$, que vale $\|x-y\|$ para todo par si y solo si $A$ conserva normas.
 
 ∎
 
@@ -1406,7 +1406,7 @@ Los tres movimientos básicos de la tabla son tres subgrupos del afín. **Centra
 
 **Teorema 3.12** (los valores propios de la covarianza: invariantes ante rotaciones, no ante escalas). Si $A$ es ortogonal, $A\Sigma A^\top$ y $\Sigma$ tienen los mismos valores propios y los vectores propios de $A\Sigma A^\top$ son $Au_k$. Recíprocamente, si $A$ es invertible y $A\Sigma A^\top$ tiene los mismos valores propios que $\Sigma$ **para toda** covarianza $\Sigma$, entonces $A$ es ortogonal.
 
-**Demostración · [Teorema 3.12](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-propios).** Si $A^\top=A^{-1}$, $A\Sigma A^\top=A\Sigma A^{-1}$ es semejante a $\Sigma$, y semejantes tienen el mismo polinomio característico; además, $\Sigma u_k=\lambda_ku_k$ da $(A\Sigma A^\top)(Au_k)=A\Sigma u_k=\lambda_kAu_k$. Recíprocamente, tomando $\Sigma=I$, que tiene todos sus valores propios iguales a 1, $AA^\top$ debe tener también todos iguales a 1; siendo simétrica y diagonalizable, $AA^\top=I$, y $A$ es ortogonal. $\blacksquare$
+**Demostración · [Teorema 3.12](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-propios).** Si $A^\top=A^{-1}$, $A\Sigma A^\top=A\Sigma A^{-1}$ es semejante a $\Sigma$, y semejantes tienen el mismo polinomio característico; además, $\Sigma u_k=\lambda_ku_k$ da $(A\Sigma A^\top)(Au_k)=A\Sigma u_k=\lambda_kAu_k$. Recíprocamente, tomando $\Sigma=I$, que tiene todos sus valores propios iguales a 1, $AA^\top$ debe tener también todos iguales a 1; siendo simétrica y diagonalizable, $AA^\top=I$, y $A$ es ortogonal.
 
 ∎
 
@@ -1422,7 +1422,7 @@ $$
 \rho'_{jk}=\frac{d_jd_k\,\sigma_{jk}}{|d_j|\sqrt{\sigma_{jj}}\;|d_k|\sqrt{\sigma_{kk}}}=\operatorname{sgn}(d_j)\operatorname{sgn}(d_k)\,\rho_{jk}.
 $$
 
-Con $d_j,d_k>0$ el factor es $1$. $\blacksquare$
+Con $d_j,d_k>0$ el factor es $1$.
 
 ∎
 
@@ -1580,7 +1580,7 @@ $$
 
 La segunda igualdad vale para todo $u$. En consecuencia, minimizar $d(u)$ (Pearson) y maximizar $a(u)=u^\top Ru$ (Hotelling) son el mismo problema, y su solución es el vector propio $u_1$ de $R$ con el mayor valor propio, con $a(u_1)=\lambda_1$.
 
-**Demostración · [Proposición 4.1](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-pearson-hotelling).** Para cada punto, el vector $z_i$ se descompone en su parte sobre la recta, $(z_i^\top u)u$, y su parte perpendicular $z_i-(z_i^\top u)u$, que son ortogonales porque $u^\top\bigl(z_i-(z_i^\top u)u\bigr)=z_i^\top u-z_i^\top u\,\|u\|^2=0$. Por Pitágoras, $\|z_i\|^2=(z_i^\top u)^2+\|z_i-(z_i^\top u)u\|^2$. Se promedia sobre $i$: el primer sumando da $a(u)$ y el segundo $d(u)$, y el promedio de $\|z_i\|^2$ no depende de $u$. Es la traza de $R$, porque $\frac1n\sum_i\|z_i\|^2=\operatorname{tr}\bigl(\frac1nZ^\top Z\bigr)$. Además $a(u)=\frac1n\sum_iu^\top z_iz_i^\top u=u^\top\bigl(\frac1nZ^\top Z\bigr)u=u^\top Ru$. Como $a+d=p$ es constante, $d$ es mínimo exactamente donde $a$ es máximo. Que el máximo de $u^\top Ru$ con $\|u\|=1$ es $\lambda_1$ y se alcanza en $u_1$ se demostró en el [cap. 2](https://aaramirez.github.io/mate-multivariante/02-analisis-general.html) (con multiplicadores de Lagrange y con el teorema espectral). $\blacksquare$
+**Demostración · [Proposición 4.1](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-pearson-hotelling).** Para cada punto, el vector $z_i$ se descompone en su parte sobre la recta, $(z_i^\top u)u$, y su parte perpendicular $z_i-(z_i^\top u)u$, que son ortogonales porque $u^\top\bigl(z_i-(z_i^\top u)u\bigr)=z_i^\top u-z_i^\top u\,\|u\|^2=0$. Por Pitágoras, $\|z_i\|^2=(z_i^\top u)^2+\|z_i-(z_i^\top u)u\|^2$. Se promedia sobre $i$: el primer sumando da $a(u)$ y el segundo $d(u)$, y el promedio de $\|z_i\|^2$ no depende de $u$. Es la traza de $R$, porque $\frac1n\sum_i\|z_i\|^2=\operatorname{tr}\bigl(\frac1nZ^\top Z\bigr)$. Además $a(u)=\frac1n\sum_iu^\top z_iz_i^\top u=u^\top\bigl(\frac1nZ^\top Z\bigr)u=u^\top Ru$. Como $a+d=p$ es constante, $d$ es mínimo exactamente donde $a$ es máximo. Que el máximo de $u^\top Ru$ con $\|u\|=1$ es $\lambda_1$ y se alcanza en $u_1$ se demostró en el [cap. 2](https://aaramirez.github.io/mate-multivariante/02-analisis-general.html) (con multiplicadores de Lagrange y con el teorema espectral).
 
 ∎
 
@@ -1622,7 +1622,7 @@ $$
 
 es decir, $\operatorname{Var}(C_k)=\lambda_k$ y componentes distintas no están correlacionadas. La suma de las varianzas de las $p$ componentes es $\sum_k\lambda_k=\operatorname{tr}R=p$: la varianza total de los indicadores estandarizados, que es la inercia de la nube.
 
-**Demostración · [Proposición 4.2](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-varianza).** La media de $C_k$ es $\frac1n\mathbf 1^\top Zu_k=0$ porque las columnas de $Z$ tienen media 0. El producto $\frac1nC_k^\top C_l=\frac1nu_k^\top Z^\top Zu_l=u_k^\top Ru_l$. Como $Ru_l=\lambda_lu_l$ y los vectores propios de una matriz simétrica son ortonormales, $u_k^\top Ru_l=\lambda_lu_k^\top u_l=\lambda_l\delta_{kl}$. La traza de $R$ es la suma de sus valores propios (es invariante por el cambio de base ortonormal $R=U\Lambda U^\top$, porque $\operatorname{tr}(U\Lambda U^\top)=\operatorname{tr}(\Lambda U^\top U)$) y, por ser $R$ una matriz de correlaciones, cada entrada diagonal vale 1, luego $\operatorname{tr}R=p$. $\blacksquare$
+**Demostración · [Proposición 4.2](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-varianza).** La media de $C_k$ es $\frac1n\mathbf 1^\top Zu_k=0$ porque las columnas de $Z$ tienen media 0. El producto $\frac1nC_k^\top C_l=\frac1nu_k^\top Z^\top Zu_l=u_k^\top Ru_l$. Como $Ru_l=\lambda_lu_l$ y los vectores propios de una matriz simétrica son ortonormales, $u_k^\top Ru_l=\lambda_lu_k^\top u_l=\lambda_l\delta_{kl}$. La traza de $R$ es la suma de sus valores propios (es invariante por el cambio de base ortonormal $R=U\Lambda U^\top$, porque $\operatorname{tr}(U\Lambda U^\top)=\operatorname{tr}(\Lambda U^\top U)$) y, por ser $R$ una matriz de correlaciones, cada entrada diagonal vale 1, luego $\operatorname{tr}R=p$.
 
 ∎
 
@@ -1634,7 +1634,7 @@ $$
 \operatorname{corr}(z^j,C_k)=\sqrt{\lambda_k}\;u_{jk}=G_{jk}.\tag{4.3}
 $$
 
-**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-correlacion).** Los dos tienen media 0, de modo que la correlación es la covarianza dividida por las desviaciones. $\operatorname{Var}(z^j)=1$ porque el indicador está reducido y $\operatorname{Var}(C_k)=\lambda_k$ por [(4.2)](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#eq:mv04-var). La covarianza es $\frac1n(z^j)^\top C_k=\frac1n(z^j)^\top Zu_k=\bigl(\tfrac1nZ^\top Zu_k\bigr)_j=(Ru_k)_j=\lambda_ku_{jk}$. Entonces $\operatorname{corr}=\lambda_ku_{jk}/(1\cdot\sqrt{\lambda_k})=\sqrt{\lambda_k}\,u_{jk}$. $\blacksquare$
+**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-correlacion).** Los dos tienen media 0, de modo que la correlación es la covarianza dividida por las desviaciones. $\operatorname{Var}(z^j)=1$ porque el indicador está reducido y $\operatorname{Var}(C_k)=\lambda_k$ por [(4.2)](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#eq:mv04-var). La covarianza es $\frac1n(z^j)^\top C_k=\frac1n(z^j)^\top Zu_k=\bigl(\tfrac1nZ^\top Zu_k\bigr)_j=(Ru_k)_j=\lambda_ku_{jk}$. Entonces $\operatorname{corr}=\lambda_ku_{jk}/(1\cdot\sqrt{\lambda_k})=\sqrt{\lambda_k}\,u_{jk}$.
 
 ∎
 
@@ -1683,7 +1683,7 @@ Para los **indicadores** valen las mismas ideas, con una simplificación: la con
 
 **Proposición 4.4** (los indicadores caen dentro del círculo unidad). Para cada indicador $j$, $\sum_{k=1}^pG_{jk}^2=1$. En consecuencia $G_{j1}^2+G_{j2}^2\le1$, la flecha del indicador queda dentro del círculo de radio 1 y su longitud al cuadrado es la calidad de $j$ en el plano.
 
-**Demostración · [Proposición 4.4](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-circulo).** Con $R=U\Lambda U^\top$, la entrada diagonal es $R_{jj}=\sum_k\lambda_ku_{jk}^2=\sum_kG_{jk}^2$. Pero $R_{jj}=1$ (es la varianza del indicador reducido), así que la suma vale 1. Con todos los sumandos no negativos, los dos primeros suman a lo más 1. Geométricamente: $z^j$ tiene norma 1 y los $G_{jk}$ son sus coordenadas respecto de los $v_k$ ortonormales. $\blacksquare$
+**Demostración · [Proposición 4.4](https://aaramirez.github.io/mate-multivariante/04-componentes-principales.html#mv04-prop-circulo).** Con $R=U\Lambda U^\top$, la entrada diagonal es $R_{jj}=\sum_k\lambda_ku_{jk}^2=\sum_kG_{jk}^2$. Pero $R_{jj}=1$ (es la varianza del indicador reducido), así que la suma vale 1. Con todos los sumandos no negativos, los dos primeros suman a lo más 1. Geométricamente: $z^j$ tiene norma 1 y los $G_{jk}$ son sus coordenadas respecto de los $v_k$ ortonormales.
 
 ∎
 
@@ -2024,7 +2024,7 @@ Una nube de puntos con covarianza $\Sigma$ de $2\times2$ (definida positiva) tie
 
 **Proposición 5.2** (los ejes de la elipse). Los ejes de la elipse $x^\top\Sigma^{-1}x=c^2$ son las rectas generadas por los vectores propios de $\Sigma$, y sus semiejes miden $c\sqrt{\lambda_1}$ y $c\sqrt{\lambda_2}$. El eje mayor forma con el eje $x$ el ángulo $\theta$ dado por $\tan2\theta=2\sigma_{xy}/(\sigma_{xx}-\sigma_{yy})$. Si $\lambda_1=\lambda_2$ (es decir, $\sigma_{xx}=\sigma_{yy}$ y $\sigma_{xy}=0$), la elipse es un círculo y todas las direcciones son ejes.
 
-**Demostración · [Proposición 5.2](https://aaramirez.github.io/mate-multivariante/05-componentes-multidimensionales.html#mv05-elipse).** Con $\Sigma=U\Lambda U^\top$, el cambio $y=U^\top x$ lleva la ecuación a $y_1^2/\lambda_1+y_2^2/\lambda_2=c^2$, una elipse con semiejes $c\sqrt{\lambda_i}$ sobre los ejes $y_i$, o sea, sobre las direcciones $u_i$. Para el ángulo, la varianza en la dirección $\theta$ es $f(\theta)=\sigma_{xx}\cos^2\theta+2\sigma_{xy}\sin\theta\cos\theta+\sigma_{yy}\sin^2\theta$, y su derivada, $f'(\theta)=-(\sigma_{xx}-\sigma_{yy})\sin2\theta+2\sigma_{xy}\cos2\theta$, se anula en $\tan2\theta=2\sigma_{xy}/(\sigma_{xx}-\sigma_{yy})$, lo que da los dos ángulos extremos, separados $90^\circ$. Si $\sigma_{xx}=\sigma_{yy}$ y $\sigma_{xy}=0$, $f$ es constante y no hay un ángulo preferido. $\blacksquare$
+**Demostración · [Proposición 5.2](https://aaramirez.github.io/mate-multivariante/05-componentes-multidimensionales.html#mv05-elipse).** Con $\Sigma=U\Lambda U^\top$, el cambio $y=U^\top x$ lleva la ecuación a $y_1^2/\lambda_1+y_2^2/\lambda_2=c^2$, una elipse con semiejes $c\sqrt{\lambda_i}$ sobre los ejes $y_i$, o sea, sobre las direcciones $u_i$. Para el ángulo, la varianza en la dirección $\theta$ es $f(\theta)=\sigma_{xx}\cos^2\theta+2\sigma_{xy}\sin\theta\cos\theta+\sigma_{yy}\sin^2\theta$, y su derivada, $f'(\theta)=-(\sigma_{xx}-\sigma_{yy})\sin2\theta+2\sigma_{xy}\cos2\theta$, se anula en $\tan2\theta=2\sigma_{xy}/(\sigma_{xx}-\sigma_{yy})$, lo que da los dos ángulos extremos, separados $90^\circ$. Si $\sigma_{xx}=\sigma_{yy}$ y $\sigma_{xy}=0$, $f$ es constante y no hay un ángulo preferido.
 
 ∎
 
@@ -2062,7 +2062,7 @@ $$
 \sum_{i}\lambda_ic_i-\sum_{i\le k}\lambda_i=\sum_{i\le k}\lambda_i(c_i-1)+\sum_{i>k}\lambda_ic_i\le\lambda_k\sum_{i\le k}(c_i-1)+\lambda_{k+1}\sum_{i>k}c_i,
 $$
 
-porque $c_i-1\le0$ y $\lambda_i\ge\lambda_k$ si $i\le k$, y $\lambda_i\le\lambda_{k+1}$ si $i>k$. Como $\sum_{i\le k}(c_i-1)=-\sum_{i>k}c_i$, el lado derecho es $(\lambda_{k+1}-\lambda_k)\sum_{i>k}c_i\le0$. Esto prueba la desigualdad. Si $\lambda_k>\lambda_{k+1}$, la igualdad exige $\sum_{i>k}c_i=0$: las filas $k+1,\dots,p$ de $W_0$ son cero, o sea $Q$ es combinación de $u_1,\dots,u_k$, y como tiene $k$ columnas independientes, genera ese subespacio. $\blacksquare$
+porque $c_i-1\le0$ y $\lambda_i\ge\lambda_k$ si $i\le k$, y $\lambda_i\le\lambda_{k+1}$ si $i>k$. Como $\sum_{i\le k}(c_i-1)=-\sum_{i>k}c_i$, el lado derecho es $(\lambda_{k+1}-\lambda_k)\sum_{i>k}c_i\le0$. Esto prueba la desigualdad. Si $\lambda_k>\lambda_{k+1}$, la igualdad exige $\sum_{i>k}c_i=0$: las filas $k+1,\dots,p$ de $W_0$ son cero, o sea $Q$ es combinación de $u_1,\dots,u_k$, y como tiene $k$ columnas independientes, genera ese subespacio.
 
 ∎
 
@@ -2090,7 +2090,7 @@ $$
 \dim G(k,p)=\tfrac{p(p-1)}2-\tfrac{k(k-1)}2-\tfrac{(p-k)(p-k-1)}2=\tfrac{2pk-2k^2}2=k(p-k).
 $$
 
-Para las gráficas: si $W\cap E^\perp=\{0\}$, la proyección ortogonal $\pi_E:W\to E$ es inyectiva y, por dimensión, un isomorfismo; entonces cada $x\in E$ tiene un único $w\in W$ con $\pi_E(w)=x$, y $A=\pi_{E^\perp}\circ(\pi_E|_W)^{-1}$ es una matriz de $(p-k)\times k$ con $W=W(A)$. Recíprocamente, cada $A$ da un plano así. $\blacksquare$
+Para las gráficas: si $W\cap E^\perp=\{0\}$, la proyección ortogonal $\pi_E:W\to E$ es inyectiva y, por dimensión, un isomorfismo; entonces cada $x\in E$ tiene un único $w\in W$ con $\pi_E(w)=x$, y $A=\pi_{E^\perp}\circ(\pi_E|_W)^{-1}$ es una matriz de $(p-k)\times k$ con $W=W(A)$. Recíprocamente, cada $A$ da un plano así.
 
 ∎
 
@@ -2120,7 +2120,7 @@ $$
 \mathcal I(W(A))=\operatorname{tr}\Sigma_{11}+2\operatorname{tr}(\Sigma_{12}A)+\bigl[\operatorname{tr}(AA^\top\Sigma_{22})-\operatorname{tr}(A^\top A\,\Sigma_{11})\bigr]+\cdots
 $$
 
-El término de primer orden es nulo para toda $A$ si y solo si $\Sigma_{12}=0$, es decir, si $\Sigma E\subseteq E$ (invariante). En ese caso, con la base de vectores propios, $\Sigma_{11}=\operatorname{diag}(\lambda_i)_{i\in S}$ y $\Sigma_{22}=\operatorname{diag}(\lambda_j)_{j\notin S}$, y el término de segundo orden es $\sum_{i\in S,\,j\notin S}(\lambda_j-\lambda_i)A_{ji}^2$. $\blacksquare$
+El término de primer orden es nulo para toda $A$ si y solo si $\Sigma_{12}=0$, es decir, si $\Sigma E\subseteq E$ (invariante). En ese caso, con la base de vectores propios, $\Sigma_{11}=\operatorname{diag}(\lambda_i)_{i\in S}$ y $\Sigma_{22}=\operatorname{diag}(\lambda_j)_{j\notin S}$, y el término de segundo orden es $\sum_{i\in S,\,j\notin S}(\lambda_j-\lambda_i)A_{ji}^2$.
 
 ∎
 
@@ -2144,7 +2144,7 @@ Para saber si el plano 1-2 de una remuestra es parecido al de la tabla completa,
 
 **Teorema 5.6** (ángulos principales por la SVD). Los cosenos de los ángulos principales son los valores singulares de $Q_1^\top Q_2$: $\cos\theta_i=\sigma_i(Q_1^\top Q_2)$. No dependen de las bases elegidas.
 
-**Demostración · [Teorema 5.6](https://aaramirez.github.io/mate-multivariante/05-componentes-multidimensionales.html#mv05-angulos).** Un vector unitario de $W_1$ es $Q_1a$ y uno de $W_2$ es $Q_2b$, con $\|a\|=\|b\|=1$. Su coseno es $a^\top(Q_1^\top Q_2)b$, y el máximo de esa expresión sobre $a$ y $b$ unitarios es el mayor valor singular de $M=Q_1^\top Q_2$, por la SVD $M=U\operatorname{diag}(s_i)V^\top$: se alcanza en $a=u_1$, $b=v_1$. Entonces $\cos\theta_1=s_1$. Para el siguiente, se pide $a\perp u_1$ y $b\perp v_1$, y el mismo argumento da $s_2$, y así hasta $s_k$. Si se cambia la base ($Q_i\to Q_iO_i$ con $O_i$ ortogonal), $M\to O_1^\top MO_2$, que tiene los mismos valores singulares. $\blacksquare$
+**Demostración · [Teorema 5.6](https://aaramirez.github.io/mate-multivariante/05-componentes-multidimensionales.html#mv05-angulos).** Un vector unitario de $W_1$ es $Q_1a$ y uno de $W_2$ es $Q_2b$, con $\|a\|=\|b\|=1$. Su coseno es $a^\top(Q_1^\top Q_2)b$, y el máximo de esa expresión sobre $a$ y $b$ unitarios es el mayor valor singular de $M=Q_1^\top Q_2$, por la SVD $M=U\operatorname{diag}(s_i)V^\top$: se alcanza en $a=u_1$, $b=v_1$. Entonces $\cos\theta_1=s_1$. Para el siguiente, se pide $a\perp u_1$ y $b\perp v_1$, y el mismo argumento da $s_2$, y así hasta $s_k$. Si se cambia la base ($Q_i\to Q_iO_i$ con $O_i$ ortogonal), $M\to O_1^\top MO_2$, que tiene los mismos valores singulares.
 
 ∎
 
@@ -2434,7 +2434,7 @@ $$
 
 y la varianza de cada indicador se parte en $\sigma_{jj}=h_j^2+\psi_j$, con $h_j^2=\sum_m\ell_{jm}^2$.
 
-**Demostración · [Proposición 6.1](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#mv06-prop-sigma).** Como $z=L f+e$ y $f,e$ tienen media 0, $\Sigma=E(zz^\top)=L E(ff^\top)L^\top+L E(fe^\top)+E(ef^\top)L^\top+E(ee^\top)$. Los términos cruzados valen 0 porque $f$ y $e$ no están correlacionados; $E(ff^\top)=I$ y $E(ee^\top)=\Psi$. Queda $LL^\top+\Psi$. La entrada $(j,j)$ es $\sum_m\ell_{jm}^2+\psi_j$. $\blacksquare$
+**Demostración · [Proposición 6.1](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#mv06-prop-sigma).** Como $z=L f+e$ y $f,e$ tienen media 0, $\Sigma=E(zz^\top)=L E(ff^\top)L^\top+L E(fe^\top)+E(ef^\top)L^\top+E(ee^\top)$. Los términos cruzados valen 0 porque $f$ y $e$ no están correlacionados; $E(ff^\top)=I$ y $E(ee^\top)=\Psi$. Queda $LL^\top+\Psi$. La entrada $(j,j)$ es $\sum_m\ell_{jm}^2+\psi_j$.
 
 ∎
 
@@ -2468,7 +2468,7 @@ $$
 
 y $z=L^*f^*+e$ con $f^*=Q^\top f$ cumple los mismos supuestos. Las comunalidades y las unicidades no cambian.
 
-**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#mv06-prop-rotacion).** $L^*L^{*\top}=L QQ^\top L^\top=LL^\top$, de modo que sumando $\Psi$ se recupera $\Sigma$. Además $L^*f^*=L QQ^\top f=L f$, y $\operatorname{Var}f^*=Q^\top Q=I$, con $f^*$ no correlacionado con $e$. La comunalidad es la entrada diagonal de $L^*L^{*\top}$, igual a la de $LL^\top$. $\blacksquare$
+**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#mv06-prop-rotacion).** $L^*L^{*\top}=L QQ^\top L^\top=LL^\top$, de modo que sumando $\Psi$ se recupera $\Sigma$. Además $L^*f^*=L QQ^\top f=L f$, y $\operatorname{Var}f^*=Q^\top Q=I$, con $f^*$ no correlacionado con $e$. La comunalidad es la entrada diagonal de $L^*L^{*\top}$, igual a la de $LL^\top$.
 
 ∎
 
@@ -2568,7 +2568,7 @@ $$
 
 de modo que la componente principal **infla** el peso de los indicadores de mayor unicidad.
 
-**Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#mv06-prop-acpaf).** De $Ru=\mu u$: $\ell(\ell^\top u)+\Psi u=\mu u$, es decir, $(\mu I-\Psi)u=(\ell^\top u)\,\ell$. Aquí $\mu>\max_j\psi_j$: el mayor valor propio de una matriz simétrica es al menos cada una de sus entradas diagonales, así que $\mu\ge R_{jj}=\ell_j^2+\psi_j>\psi_j$ para todo $j$, porque se supone $\ell_j\ne0$ (un indicador sin carga no pertenece al factor). Entonces $\mu I-\Psi$ es invertible y $u=(\ell^\top u)(\mu I-\Psi)^{-1}\ell$, que es [(6.5)](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#eq:mv06-acpaf) componente a componente. Además $\ell^\top u\ne0$: si fuera $0$, saldría $(\mu I-\Psi)u=0$ y $u=0$, que no es un vector propio. En (a) el denominador es el mismo para todo $j$ y $u\propto\ell$. $\blacksquare$
+**Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#mv06-prop-acpaf).** De $Ru=\mu u$: $\ell(\ell^\top u)+\Psi u=\mu u$, es decir, $(\mu I-\Psi)u=(\ell^\top u)\,\ell$. Aquí $\mu>\max_j\psi_j$: el mayor valor propio de una matriz simétrica es al menos cada una de sus entradas diagonales, así que $\mu\ge R_{jj}=\ell_j^2+\psi_j>\psi_j$ para todo $j$, porque se supone $\ell_j\ne0$ (un indicador sin carga no pertenece al factor). Entonces $\mu I-\Psi$ es invertible y $u=(\ell^\top u)(\mu I-\Psi)^{-1}\ell$, que es [(6.5)](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#eq:mv06-acpaf) componente a componente. Además $\ell^\top u\ne0$: si fuera $0$, saldría $(\mu I-\Psi)u=0$ y $u=0$, que no es un vector propio. En (a) el denominador es el mismo para todo $j$ y $u\propto\ell$.
 
 ∎
 
@@ -2861,7 +2861,7 @@ $$
 S=D_r^{-1/2}\bigl(P-rc^\top\bigr)D_c^{-1/2},\qquad S_{ij}=\frac{p_{ij}-r_ic_j}{\sqrt{r_ic_j}} .\tag{7.2}
 $$
 
-**Demostración · [Proposición 7.3](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#mv07-prop-s).** Es una multiplicación: $D_r^{1/2}\bigl(D_r^{-1}P-\mathbf 1c^\top\bigr)D_c^{-1/2}=D_r^{-1/2}P\,D_c^{-1/2}-D_r^{1/2}\mathbf 1c^\top D_c^{-1/2}$, y como $D_r^{1/2}\mathbf 1=D_r^{-1/2}r$, el segundo término es $D_r^{-1/2}rc^\top D_c^{-1/2}$. Se saca el factor común. La entrada $(i,j)$ es $(p_{ij}-r_ic_j)/\sqrt{r_ic_j}$. $\blacksquare$
+**Demostración · [Proposición 7.3](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#mv07-prop-s).** Es una multiplicación: $D_r^{1/2}\bigl(D_r^{-1}P-\mathbf 1c^\top\bigr)D_c^{-1/2}=D_r^{-1/2}P\,D_c^{-1/2}-D_r^{1/2}\mathbf 1c^\top D_c^{-1/2}$, y como $D_r^{1/2}\mathbf 1=D_r^{-1/2}r$, el segundo término es $D_r^{-1/2}rc^\top D_c^{-1/2}$. Se saca el factor común. La entrada $(i,j)$ es $(p_{ij}-r_ic_j)/\sqrt{r_ic_j}$.
 
 ∎
 
@@ -2877,7 +2877,7 @@ Un perfil fila tiene sus $q$ coordenadas no negativas y suma 1: es un punto del 
 
 **Proposición 7.4** (el centro de gravedad es el perfil medio). El centro de gravedad de la nube de perfiles fila, con pesos $r_i$, es $c$.
 
-**Demostración · [Proposición 7.4](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#mv07-prop-g).** La coordenada $j$ del centro es $\sum_ir_i\,(p_{ij}/r_i)=\sum_ip_{ij}=c_j$. $\blacksquare$
+**Demostración · [Proposición 7.4](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#mv07-prop-g).** La coordenada $j$ del centro es $\sum_ir_i\,(p_{ij}/r_i)=\sum_ip_{ij}=c_j$.
 
 ∎
 
@@ -2911,7 +2911,7 @@ $$
 \frac1{c_j}\Bigl(q_i\tfrac{c_j}{r_i}-q_{i'}\tfrac{c_j}{r_{i'}}\Bigr)^2+\frac1{c_{j'}}\Bigl(q_i\tfrac{c_{j'}}{r_i}-q_{i'}\tfrac{c_{j'}}{r_{i'}}\Bigr)^2=(c_j+c_{j'})\Bigl(\frac{q_i}{r_i}-\frac{q_{i'}}{r_{i'}}\Bigr)^2 ,
 $$
 
-porque el factor $c_j^2/c_j=c_j$ sale de cada paréntesis. Después vale $\frac1{c_J}\bigl(q_i\frac{c_J}{r_i}-q_{i'}\frac{c_J}{r_{i'}}\bigr)^2=c_J\bigl(\frac{q_i}{r_i}-\frac{q_{i'}}{r_{i'}}\bigr)^2$, que es lo mismo. Para las filas se repite el argumento con $r_i$ en vez de $c_j$. $\blacksquare$
+porque el factor $c_j^2/c_j=c_j$ sale de cada paréntesis. Después vale $\frac1{c_J}\bigl(q_i\frac{c_J}{r_i}-q_{i'}\frac{c_J}{r_{i'}}\bigr)^2=c_J\bigl(\frac{q_i}{r_i}-\frac{q_{i'}}{r_{i'}}\bigr)^2$, que es lo mismo. Para las filas se repite el argumento con $r_i$ en vez de $c_j$.
 
 ∎
 
@@ -2947,7 +2947,7 @@ $$
 r_i\,d^2(i,c)=\sum_j\frac{r_i}{c_j}\cdot\frac{(p_{ij}-r_ic_j)^2}{r_i^2}=\sum_j\frac{(p_{ij}-r_ic_j)^2}{r_ic_j}.
 $$
 
-Sumando sobre $i$ se tiene la primera igualdad. Para la segunda, $n_{ij}-E_{ij}=n(p_{ij}-r_ic_j)$ y $E_{ij}=nr_ic_j$, así que $\frac{(n_{ij}-E_{ij})^2}{E_{ij}}=n\frac{(p_{ij}-r_ic_j)^2}{r_ic_j}$, y sumando, $\chi^2=nI$. Por último, $I$ es la suma de los cuadrados de las entradas de $S$, y la suma de los cuadrados de las entradas es la traza de $S^\top S$, es decir, la suma de sus valores propios $\lambda_k$ (cap. 2). La nube de columnas tiene por matriz la transpuesta de $S$, que tiene la misma norma de Frobenius. $\blacksquare$
+Sumando sobre $i$ se tiene la primera igualdad. Para la segunda, $n_{ij}-E_{ij}=n(p_{ij}-r_ic_j)$ y $E_{ij}=nr_ic_j$, así que $\frac{(n_{ij}-E_{ij})^2}{E_{ij}}=n\frac{(p_{ij}-r_ic_j)^2}{r_ic_j}$, y sumando, $\chi^2=nI$. Por último, $I$ es la suma de los cuadrados de las entradas de $S$, y la suma de los cuadrados de las entradas es la traza de $S^\top S$, es decir, la suma de sus valores propios $\lambda_k$ (cap. 2). La nube de columnas tiene por matriz la transpuesta de $S$, que tiene la misma norma de Frobenius.
 
 ∎
 
@@ -2997,7 +2997,7 @@ $$
 \sigma_ku_{ik}=\sum_j\frac{p_{ij}-r_ic_j}{\sqrt{r_ic_j}}\,v_{jk}=\frac1{\sqrt{r_i}}\sum_j(p_{ij}-r_ic_j)\frac{G_{jk}}{\sigma_k},
 $$
 
-porque $v_{jk}=\sqrt{c_j}\,G_{jk}/\sigma_k$ por [(7.5)](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#eq:mv07-coord). La parte $-r_i\sum_jc_jG_{jk}$ vale cero, y queda $\sigma_ku_{ik}=\frac{1}{\sigma_k\sqrt{r_i}}\sum_jp_{ij}G_{jk}$. Como $u_{ik}\sigma_k=\sqrt{r_i}F_{ik}$, se despeja $F_{ik}=\frac1{\sigma_k}\sum_j\frac{p_{ij}}{r_i}G_{jk}$. La otra fórmula sale de $S^\top u_k=\sigma_kv_k$ de la misma manera. $\blacksquare$
+porque $v_{jk}=\sqrt{c_j}\,G_{jk}/\sigma_k$ por [(7.5)](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#eq:mv07-coord). La parte $-r_i\sum_jc_jG_{jk}$ vale cero, y queda $\sigma_ku_{ik}=\frac{1}{\sigma_k\sqrt{r_i}}\sum_jp_{ij}G_{jk}$. Como $u_{ik}\sigma_k=\sqrt{r_i}F_{ik}$, se despeja $F_{ik}=\frac1{\sigma_k}\sum_j\frac{p_{ij}}{r_i}G_{jk}$. La otra fórmula sale de $S^\top u_k=\sigma_kv_k$ de la misma manera.
 
 ∎
 
@@ -3031,7 +3031,7 @@ $$
 
 y truncada en $s$ ejes retenidos es la mejor aproximación de rango $s$ de $S$ (Eckart-Young, [cap. 2](https://aaramirez.github.io/mate-multivariante/02-analisis-general.html)), con error de $\chi^2$ igual a $n\sum_{k>s}\lambda_k$.
 
-**Demostración · [Teorema 7.8](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#mv07-reconst).** De $S=\sum_k\sigma_ku_kv_k^\top$ y $u_{ik}=\sqrt{r_i}F_{ik}/\sigma_k$, $v_{jk}=\sqrt{c_j}G_{jk}/\sigma_k$ se tiene $S_{ij}=\sqrt{r_ic_j}\sum_kF_{ik}G_{jk}/\sigma_k$. Y de [(7.2)](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#eq:mv07-S), $p_{ij}=r_ic_j+\sqrt{r_ic_j}\,S_{ij}$. Se sustituye. La parte de Eckart-Young es el cap. 2: el error de la mejor aproximación de rango $s$ en norma de Frobenius al cuadrado es la suma de los $\sigma_k^2$ descartados, y esa norma es la inercia. $\blacksquare$
+**Demostración · [Teorema 7.8](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#mv07-reconst).** De $S=\sum_k\sigma_ku_kv_k^\top$ y $u_{ik}=\sqrt{r_i}F_{ik}/\sigma_k$, $v_{jk}=\sqrt{c_j}G_{jk}/\sigma_k$ se tiene $S_{ij}=\sqrt{r_ic_j}\sum_kF_{ik}G_{jk}/\sigma_k$. Y de [(7.2)](https://aaramirez.github.io/mate-multivariante/07-correspondencias-binarias.html#eq:mv07-S), $p_{ij}=r_ic_j+\sqrt{r_ic_j}\,S_{ij}$. Se sustituye. La parte de Eckart-Young es el cap. 2: el error de la mejor aproximación de rango $s$ en norma de Frobenius al cuadrado es la suma de los $\sigma_k^2$ descartados, y esa norma es la inercia.
 
 ∎
 
@@ -3822,7 +3822,7 @@ La concordancia simple es una distancia euclídea disfrazada, y eso permite usar
 
 **Proposición 9.3** (la concordancia simple es euclídea). Para $x,y\in\{0,1\}^p$, $\ \|x-y\|^2=b+c=p\,(1-S_{sm})$. Por tanto $1-S_{sm}=\|x-y\|^2/p$ y $\sqrt{1-S_{sm}}$ es una distancia euclídea (la de $x/\sqrt p$ a $y/\sqrt p$).
 
-**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-sm-euclidea).** En cada coordenada $(x_j-y_j)^2$ vale 1 si las marcas difieren y 0 si coinciden. Las que difieren son las $b$ en que $x_j=1,y_j=0$ y las $c$ en que $x_j=0,y_j=1$, así que $\|x-y\|^2=b+c$. Como $a+b+c+d=p$, $b+c=p-(a+d)=p\,(1-S_{sm})$. $\blacksquare$
+**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-sm-euclidea).** En cada coordenada $(x_j-y_j)^2$ vale 1 si las marcas difieren y 0 si coinciden. Las que difieren son las $b$ en que $x_j=1,y_j=0$ y las $c$ en que $x_j=0,y_j=1$, así que $\|x-y\|^2=b+c$. Como $a+b+c+d=p$, $b+c=p-(a+d)=p\,(1-S_{sm})$.
 
 ∎
 
@@ -3836,7 +3836,7 @@ $$
 1-\frac{|x-y|}{R}=\frac1R\int_0^R\Bigl(\mathbf 1[x>t]\,\mathbf 1[y>t]+\mathbf 1[x\le t]\,\mathbf 1[y\le t]\Bigr)dt,
 $$
 
-un producto interno en $L^2[0,R]$. Con los vectores $\varphi_i$ así formados (concatenados y reescalados por $1/\sqrt p$), $S_{ii'}=\langle\varphi_i,\varphi_{i'}\rangle$ y $S_{ii}=1$, de donde $\|\varphi_i-\varphi_{i'}\|^2=S_{ii}+S_{i'i'}-2S_{ii'}=2(1-S_{ii'})$. $\blacksquare$
+un producto interno en $L^2[0,R]$. Con los vectores $\varphi_i$ así formados (concatenados y reescalados por $1/\sqrt p$), $S_{ii'}=\langle\varphi_i,\varphi_{i'}\rangle$ y $S_{ii}=1$, de donde $\|\varphi_i-\varphi_{i'}\|^2=S_{ii}+S_{i'i'}-2S_{ii'}=2(1-S_{ii'})$.
 
 ∎
 
@@ -3852,7 +3852,7 @@ $$
 d_q^2(i,i')=\sum_{k\le q}(F_{ik}-F_{i'k})^2=d^2(i,i')-\sum_{k>q}(F_{ik}-F_{i'k})^2\ \le\ d^2(i,i').\tag{9.2}
 $$
 
-**Demostración · [Proposición 9.5](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-ejes).** Una matriz ortogonal conserva la norma: $\|(Z_i-Z_{i'})U\|^2=(Z_i-Z_{i'})UU^\top(Z_i-Z_{i'})^\top=\|Z_i-Z_{i'}\|^2$. Escribir ese cuadrado coordenada por coordenada y pasar al otro miembro los términos $k>q$ da [(9.2)](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#eq:mv09-trunca); todos son cuadrados, luego no negativos. $\blacksquare$
+**Demostración · [Proposición 9.5](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-ejes).** Una matriz ortogonal conserva la norma: $\|(Z_i-Z_{i'})U\|^2=(Z_i-Z_{i'})UU^\top(Z_i-Z_{i'})^\top=\|Z_i-Z_{i'}\|^2$. Escribir ese cuadrado coordenada por coordenada y pasar al otro miembro los términos $k>q$ da [(9.2)](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#eq:mv09-trunca); todos son cuadrados, luego no negativos.
 
 ∎
 
@@ -3931,7 +3931,7 @@ $$
 \|x_i-g\|^2=\|x_i-g_h\|^2+\|g_h-g\|^2+2\,\langle x_i-g_h,\ g_h-g\rangle .
 $$
 
-Se suma sobre $i\in C_h$. El último término da $2\bigl\langle\sum_{i\in C_h}(x_i-g_h),\,g_h-g\bigr\rangle=0$, porque $\sum_{i\in C_h}(x_i-g_h)=n_hg_h-n_hg_h=0$ (el centro de un grupo es el punto respecto del cual la suma de las desviaciones se anula). Queda $\sum_{i\in C_h}\|x_i-g\|^2=\sum_{i\in C_h}\|x_i-g_h\|^2+n_h\|g_h-g\|^2$. Sumando sobre los $k$ grupos, el primer miembro es $T$ y el segundo es $W+B$. $\blacksquare$
+Se suma sobre $i\in C_h$. El último término da $2\bigl\langle\sum_{i\in C_h}(x_i-g_h),\,g_h-g\bigr\rangle=0$, porque $\sum_{i\in C_h}(x_i-g_h)=n_hg_h-n_hg_h=0$ (el centro de un grupo es el punto respecto del cual la suma de las desviaciones se anula). Queda $\sum_{i\in C_h}\|x_i-g\|^2=\sum_{i\in C_h}\|x_i-g_h\|^2+n_h\|g_h-g\|^2$. Sumando sobre los $k$ grupos, el primer miembro es $T$ y el segundo es $W+B$.
 
 ∎
 
@@ -3953,7 +3953,7 @@ Por grupo, con $k=3$, la inercia dentro es 189,41 (las 24 cálidas), 153,47 (las
 
 **Corolario 9.7** (refinar baja la inercia de dentro). Si $P'$ refina a $P$ (cada grupo de $P'$ está dentro de uno de $P$), entonces $W(P')\le W(P)$ y $B(P')\ge B(P)$. En particular, $W$ no puede servir para elegir $k$: siempre baja al subir $k$, hasta $0$ con $n$ grupos.
 
-**Demostración · [Corolario 9.7](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-refina).** Un grupo $C$ de $P$ se parte en subgrupos $C_1,\dots,C_m$ de $P'$. Aplicando Huygens al conjunto $C$ como si fuera toda la nube, su inercia respecto de su centro es la suma de las inercias de los $C_j$ respecto de sus centros más la inercia entre esos centros, que es no negativa. Sumando sobre los grupos de $P$ resulta $W(P)=W(P')+(\text{algo}\ge0)$. Como $T=B+W$ no cambia, $B$ sube lo mismo. $\blacksquare$
+**Demostración · [Corolario 9.7](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-refina).** Un grupo $C$ de $P$ se parte en subgrupos $C_1,\dots,C_m$ de $P'$. Aplicando Huygens al conjunto $C$ como si fuera toda la nube, su inercia respecto de su centro es la suma de las inercias de los $C_j$ respecto de sus centros más la inercia entre esos centros, que es no negativa. Sumando sobre los grupos de $P$ resulta $W(P)=W(P')+(\text{algo}\ge0)$. Como $T=B+W$ no cambia, $B$ sube lo mismo.
 
 ∎
 
@@ -3986,7 +3986,7 @@ $$
 Como $g_a-g_c=\frac{n_{a'}}{n_a+n_{a'}}(g_a-g_{a'})$ y $g_{a'}-g_c=\frac{n_a}{n_a+n_{a'}}(g_{a'}-g_a)$,
 
 $$
-\Delta I=\frac{n_an_{a'}^2+n_{a'}n_a^2}{(n_a+n_{a'})^2}\|g_a-g_{a'}\|^2=\frac{n_an_{a'}}{n_a+n_{a'}}\|g_a-g_{a'}\|^2. \qquad\blacksquare
+\Delta I=\frac{n_an_{a'}^2+n_{a'}n_a^2}{(n_a+n_{a'})^2}\|g_a-g_{a'}\|^2=\frac{n_an_{a'}}{n_a+n_{a'}}\|g_a-g_{a'}\|^2.
 $$
 
 ∎
@@ -4018,7 +4018,7 @@ Se repite hasta que ninguna ciudad cambie de grupo. Cada paso tiene su demostrac
 
 **Teorema 9.9** (k-medias baja la inercia y termina). Cada paso del algoritmo de Lloyd deja $J$ igual o menor. Si en un paso algún grupo cambia, $J$ baja estrictamente (con la regla de que una ciudad empatada se queda en su grupo). Por tanto el algoritmo termina en un número finito de pasos, en una partición que es un **punto fijo**: sus centros son los centros de gravedad de sus grupos y cada ciudad está en el grupo de su centro más cercano.
 
-**Demostración · [Teorema 9.9](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-kmedias).** *Asignar.* Con los centros fijos, $J=\sum_i\|x_i-c_{\pi(i)}\|^2$ y cada sumando es mínimo cuando $\pi(i)$ es el centro más cercano; mover una ciudad a un centro más cercano no puede subir su término, y si lo hace a uno estrictamente más cercano, lo baja. *Recalcular.* Con los grupos fijos, para cualquier punto $c$, por Huygens aplicado al grupo $C_h$ (con $c$ en lugar del centro global), $\sum_{i\in C_h}\|x_i-c\|^2=\sum_{i\in C_h}\|x_i-g_h\|^2+n_h\|g_h-c\|^2\ge\sum_{i\in C_h}\|x_i-g_h\|^2$, con igualdad solo si $c=g_h$: el centro de gravedad es el mejor centro posible, y reemplazarlo no sube $J$. Así $J$ no sube en ningún paso. Si en un paso de asignar cambia algún grupo, alguna ciudad pasa a un centro estrictamente más cercano y $J$ baja; entonces no se repite ninguna partición. Como hay un número finito de particiones, el algoritmo termina, y en la última vuelta no cambió ninguna asignación: ese es el punto fijo. $\blacksquare$
+**Demostración · [Teorema 9.9](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-kmedias).** *Asignar.* Con los centros fijos, $J=\sum_i\|x_i-c_{\pi(i)}\|^2$ y cada sumando es mínimo cuando $\pi(i)$ es el centro más cercano; mover una ciudad a un centro más cercano no puede subir su término, y si lo hace a uno estrictamente más cercano, lo baja. *Recalcular.* Con los grupos fijos, para cualquier punto $c$, por Huygens aplicado al grupo $C_h$ (con $c$ en lugar del centro global), $\sum_{i\in C_h}\|x_i-c\|^2=\sum_{i\in C_h}\|x_i-g_h\|^2+n_h\|g_h-c\|^2\ge\sum_{i\in C_h}\|x_i-g_h\|^2$, con igualdad solo si $c=g_h$: el centro de gravedad es el mejor centro posible, y reemplazarlo no sube $J$. Así $J$ no sube en ningún paso. Si en un paso de asignar cambia algún grupo, alguna ciudad pasa a un centro estrictamente más cercano y $J$ baja; entonces no se repite ninguna partición. Como hay un número finito de particiones, el algoritmo termina, y en la última vuelta no cambió ninguna asignación: ese es el punto fijo.
 
 ∎
 
@@ -4290,7 +4290,7 @@ $T$ es la dispersión **total**, $W$ la de **dentro** (*within*) y $B$ la de **e
 
 **Lema 10.2** (Huygens matricial). $T=B+W$.
 
-**Demostración · [Lema 10.2](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-huygens).** Para $i$ en el grupo $k$, $z_i-g=(z_i-g_k)+(g_k-g)$. Al desarrollar el producto exterior aparecen $(z_i-g_k)(z_i-g_k)^\top$, $(g_k-g)(g_k-g)^\top$ y dos términos cruzados. Al sumar sobre $i\in k$ los cruzados valen $\bigl(\sum_{i\in k}(z_i-g_k)\bigr)(g_k-g)^\top$ y su transpuesta, y $\sum_{i\in k}(z_i-g_k)=0$ por definición de $g_k$. Quedan $W$ y $\sum_kn_k(g_k-g)(g_k-g)^\top=B$. $\blacksquare$
+**Demostración · [Lema 10.2](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-huygens).** Para $i$ en el grupo $k$, $z_i-g=(z_i-g_k)+(g_k-g)$. Al desarrollar el producto exterior aparecen $(z_i-g_k)(z_i-g_k)^\top$, $(g_k-g)(g_k-g)^\top$ y dos términos cruzados. Al sumar sobre $i\in k$ los cruzados valen $\bigl(\sum_{i\in k}(z_i-g_k)\bigr)(g_k-g)^\top$ y su transpuesta, y $\sum_{i\in k}(z_i-g_k)=0$ por definición de $g_k$. Quedan $W$ y $\sum_kn_k(g_k-g)(g_k-g)^\top=B$.
 
 ∎
 
@@ -4312,7 +4312,7 @@ $$
 J(u)=\frac{v^\top\,(W^{-1/2}BW^{-1/2})\,v}{v^\top v}=\frac{v^\top Cv}{v^\top v},\qquad C=W^{-1/2}BW^{-1/2}.
 $$
 
-$C$ es simétrica y semidefinida positiva ($v^\top Cv=(W^{-1/2}v)^\top B(W^{-1/2}v)\ge0$ porque $B$ lo es). Por el teorema espectral, $C=\sum_k\lambda_ke_ke_k^\top$ con $e_k$ ortonormales y $\lambda_1\ge\lambda_2\ge\dots\ge0$; escribiendo $v=\sum_kc_ke_k$, $J=\sum_k\lambda_kc_k^2/\sum_kc_k^2\le\lambda_1$, con igualdad si y solo si $v$ está en el espacio propio de $\lambda_1$. Entre los $v$ ortogonales a $e_1,\dots,e_{j-1}$ el máximo es igual de directo: $\lambda_j$ en $e_j$. Volviendo a $u_k=W^{-1/2}e_k$: $W^{-1}Bu_k=W^{-1/2}\,C\,e_k=\lambda_ku_k$, así que los $\lambda_k$ son los valores propios de $W^{-1}B$ y los $u_k$ sus vectores propios, y $e_j\perp e_k$ es $u_j^\top Wu_k=0$. $\blacksquare$
+$C$ es simétrica y semidefinida positiva ($v^\top Cv=(W^{-1/2}v)^\top B(W^{-1/2}v)\ge0$ porque $B$ lo es). Por el teorema espectral, $C=\sum_k\lambda_ke_ke_k^\top$ con $e_k$ ortonormales y $\lambda_1\ge\lambda_2\ge\dots\ge0$; escribiendo $v=\sum_kc_ke_k$, $J=\sum_k\lambda_kc_k^2/\sum_kc_k^2\le\lambda_1$, con igualdad si y solo si $v$ está en el espacio propio de $\lambda_1$. Entre los $v$ ortogonales a $e_1,\dots,e_{j-1}$ el máximo es igual de directo: $\lambda_j$ en $e_j$. Volviendo a $u_k=W^{-1/2}e_k$: $W^{-1}Bu_k=W^{-1/2}\,C\,e_k=\lambda_ku_k$, así que los $\lambda_k$ son los valores propios de $W^{-1}B$ y los $u_k$ sus vectores propios, y $e_j\perp e_k$ es $u_j^\top Wu_k=0$.
 
 ∎
 
@@ -4338,7 +4338,7 @@ $$
 B=n_1\frac{n_2^2}{n^2}dd^\top+n_2\frac{n_1^2}{n^2}dd^\top=\frac{n_1n_2(n_2+n_1)}{n^2}dd^\top=\frac{n_1n_2}{n}dd^\top .
 $$
 
-Para cualquier $u$, $W^{-1}Bu=\frac{n_1n_2}{n}(d^\top u)\,W^{-1}d$: la imagen está siempre en la recta generada por $W^{-1}d$, de modo que un vector propio con valor propio no nulo es múltiplo de $W^{-1}d$. Al aplicarlo a $u=W^{-1}d$ se obtiene $\frac{n_1n_2}{n}(d^\top W^{-1}d)\,W^{-1}d$: el valor propio es el escrito. $\blacksquare$
+Para cualquier $u$, $W^{-1}Bu=\frac{n_1n_2}{n}(d^\top u)\,W^{-1}d$: la imagen está siempre en la recta generada por $W^{-1}d$, de modo que un vector propio con valor propio no nulo es múltiplo de $W^{-1}d$. Al aplicarlo a $u=W^{-1}d$ se obtiene $\frac{n_1n_2}{n}(d^\top W^{-1}d)\,W^{-1}d$: el valor propio es el escrito.
 
 ∎
 
@@ -4356,7 +4356,7 @@ Con $K$ grupos hay más de una dirección útil, los **ejes canónicos** (*canon
 
 **Proposición 10.6** (los ejes canónicos). (a) $W^{-1}B$ tiene a lo más $r=\min(p,K-1)$ valores propios positivos; los demás son cero. (b) Las variables canónicas $s_k=u_k^\top(z-g)$ no tienen correlación dentro de los grupos: $u_j^\top Wu_k=0$ si $j\ne k$; con $u_k^\top Wu_k=n-K$ tienen varianza de dentro 1. (c) $\prod_k(1+\lambda_k)=\det T/\det W$.
 
-**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-ejes).** (a) La suma $\sum_kn_k(g_k-g)=0$ (porque $\sum_kn_kg_k=ng$) dice que los $K$ vectores $g_k-g$ son linealmente dependientes: generan un subespacio de dimensión a lo más $K-1$. $B=\sum_kn_k(g_k-g)(g_k-g)^\top$ tiene su imagen en ese subespacio, así que $\operatorname{rango}B\le K-1$; también $\le p$. Los valores propios positivos de $W^{-1}B$ son los de $C=W^{-1/2}BW^{-1/2}$, que tiene el mismo rango que $B$. (b) Es la ortogonalidad $e_j^\top e_k=0$ de la demostración de Fisher, escrita en $u$; la normalización $u_k^\top Wu_k=n-K$ se elige para que la covarianza de dentro estimada, $W/(n-K)$, sea 1. (c) $T=B+W=W^{1/2}(I+C)W^{1/2}$, de donde $\det T=\det W\cdot\det(I+C)=\det W\prod_k(1+\lambda_k)$. $\blacksquare$
+**Demostración · [Proposición 10.6](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-ejes).** (a) La suma $\sum_kn_k(g_k-g)=0$ (porque $\sum_kn_kg_k=ng$) dice que los $K$ vectores $g_k-g$ son linealmente dependientes: generan un subespacio de dimensión a lo más $K-1$. $B=\sum_kn_k(g_k-g)(g_k-g)^\top$ tiene su imagen en ese subespacio, así que $\operatorname{rango}B\le K-1$; también $\le p$. Los valores propios positivos de $W^{-1}B$ son los de $C=W^{-1/2}BW^{-1/2}$, que tiene el mismo rango que $B$. (b) Es la ortogonalidad $e_j^\top e_k=0$ de la demostración de Fisher, escrita en $u$; la normalización $u_k^\top Wu_k=n-K$ se elige para que la covarianza de dentro estimada, $W/(n-K)$, sea 1. (c) $T=B+W=W^{1/2}(I+C)W^{1/2}$, de donde $\det T=\det W\cdot\det(I+C)=\det W\prod_k(1+\lambda_k)$.
 
 ∎
 
@@ -4376,7 +4376,7 @@ La proposición siguiente justifica pasar del espacio de 15 dimensiones al plano
 
 **Proposición 10.7** (clasificar en el plano canónico). Con probabilidades a priori iguales, asignar $z$ al grupo de centro más cercano en la distancia de Mahalanobis de $W$ da el mismo resultado que asignarlo al centro más cercano en el espacio de las $r$ variables canónicas con la distancia euclídea.
 
-**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-reduccion).** En las coordenadas blanqueadas $\tilde z=W^{-1/2}z$ la distancia de Mahalanobis es la euclídea. Los vectores $\tilde g_k-\tilde g$ generan el subespacio $H$ de dimensión $r$ donde viven las diferencias entre centros, y los vectores propios $e_1,\dots,e_r$ de $C$ con valor propio positivo son una base ortonormal de $H$ (porque $C$ es la dispersión entre grupos de los datos blanqueados). Descompón $\tilde z-\tilde g=h+h^\perp$ con $h\in H$ y $h^\perp\perp H$. Para cada grupo, $\|\tilde z-\tilde g_k\|^2=\|h-(\tilde g_k-\tilde g)\|^2+\|h^\perp\|^2$ porque $\tilde g_k-\tilde g\in H$; el segundo sumando es el mismo para todos los grupos. Comparar las distancias a los centros es comparar el primer sumando, que usa solo las coordenadas $e_j^\top(\tilde z-\tilde g)$, $j\le r$: las variables canónicas. $\blacksquare$
+**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-reduccion).** En las coordenadas blanqueadas $\tilde z=W^{-1/2}z$ la distancia de Mahalanobis es la euclídea. Los vectores $\tilde g_k-\tilde g$ generan el subespacio $H$ de dimensión $r$ donde viven las diferencias entre centros, y los vectores propios $e_1,\dots,e_r$ de $C$ con valor propio positivo son una base ortonormal de $H$ (porque $C$ es la dispersión entre grupos de los datos blanqueados). Descompón $\tilde z-\tilde g=h+h^\perp$ con $h\in H$ y $h^\perp\perp H$. Para cada grupo, $\|\tilde z-\tilde g_k\|^2=\|h-(\tilde g_k-\tilde g)\|^2+\|h^\perp\|^2$ porque $\tilde g_k-\tilde g\in H$; el segundo sumando es el mismo para todos los grupos. Comparar las distancias a los centros es comparar el primer sumando, que usa solo las coordenadas $e_j^\top(\tilde z-\tilde g)$, $j\le r$: las variables canónicas.
 
 ∎
 
@@ -4394,7 +4394,7 @@ $$
 
 es decir, al grupo 1 si y solo si $(\mu_1-\mu_2)^\top\Sigma^{-1}\bigl(x-\tfrac{\mu_1+\mu_2}2\bigr)>\ln(\pi_2/\pi_1)$. Es una **regla lineal** en $x$.
 
-**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-regla).** La probabilidad a posteriori de $k$ es proporcional a $\pi_kf_k(x)$, y la regla de Bayes escoge el $k$ que la maximiza. Tomando logaritmo, $\ln\pi_kf_k(x)=\ln\pi_k-\tfrac p2\ln2\pi-\tfrac12\ln\det\Sigma-\tfrac12(x-\mu_k)^\top\Sigma^{-1}(x-\mu_k)$, y los términos que no dependen de $k$ no cuentan. Al desarrollar el cuadrado, $-\tfrac12x^\top\Sigma^{-1}x$ tampoco depende de $k$ (porque $\Sigma$ es **la misma**), y queda $\delta_k(x)$ salvo constantes. La diferencia es $\delta_1-\delta_2=(\mu_1-\mu_2)^\top\Sigma^{-1}x-\tfrac12(\mu_1^\top\Sigma^{-1}\mu_1-\mu_2^\top\Sigma^{-1}\mu_2)+\ln\frac{\pi_1}{\pi_2}$ y, como $\mu_1^\top\Sigma^{-1}\mu_1-\mu_2^\top\Sigma^{-1}\mu_2=(\mu_1-\mu_2)^\top\Sigma^{-1}(\mu_1+\mu_2)$, es positiva si y solo si se cumple la desigualdad enunciada. $\blacksquare$
+**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-regla).** La probabilidad a posteriori de $k$ es proporcional a $\pi_kf_k(x)$, y la regla de Bayes escoge el $k$ que la maximiza. Tomando logaritmo, $\ln\pi_kf_k(x)=\ln\pi_k-\tfrac p2\ln2\pi-\tfrac12\ln\det\Sigma-\tfrac12(x-\mu_k)^\top\Sigma^{-1}(x-\mu_k)$, y los términos que no dependen de $k$ no cuentan. Al desarrollar el cuadrado, $-\tfrac12x^\top\Sigma^{-1}x$ tampoco depende de $k$ (porque $\Sigma$ es **la misma**), y queda $\delta_k(x)$ salvo constantes. La diferencia es $\delta_1-\delta_2=(\mu_1-\mu_2)^\top\Sigma^{-1}x-\tfrac12(\mu_1^\top\Sigma^{-1}\mu_1-\mu_2^\top\Sigma^{-1}\mu_2)+\ln\frac{\pi_1}{\pi_2}$ y, como $\mu_1^\top\Sigma^{-1}\mu_1-\mu_2^\top\Sigma^{-1}\mu_2=(\mu_1-\mu_2)^\top\Sigma^{-1}(\mu_1+\mu_2)$, es positiva si y solo si se cumple la desigualdad enunciada.
 
 ∎
 
@@ -4404,7 +4404,7 @@ La conexión con Fisher es inmediata: al estimar con la muestra ($\mu_k$ por $g_
 
 **Proposición 10.9** (el error de la regla lineal). Con probabilidades iguales y $\Delta^2=(\mu_1-\mu_2)^\top\Sigma^{-1}(\mu_1-\mu_2)$ (el cuadrado de la distancia de Mahalanobis entre los centros), la probabilidad de error de la regla de Bayes es $\Phi(-\Delta/2)$, con $\Phi$ la función de distribución de la normal estándar.
 
-**Demostración · [Proposición 10.9](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-error).** Sea $s(x)=(\mu_1-\mu_2)^\top\Sigma^{-1}(x-\tfrac{\mu_1+\mu_2}2)$, que es lineal en $x$. Si $x\sim N(\mu_1,\Sigma)$, $s$ es normal con media $(\mu_1-\mu_2)^\top\Sigma^{-1}\tfrac{\mu_1-\mu_2}2=\Delta^2/2$ y varianza $(\mu_1-\mu_2)^\top\Sigma^{-1}\Sigma\Sigma^{-1}(\mu_1-\mu_2)=\Delta^2$. Se clasifica mal al grupo 1 cuando $s<0$: $P=\Phi\bigl(\frac{0-\Delta^2/2}{\Delta}\bigr)=\Phi(-\Delta/2)$. Por simetría el error del grupo 2 es el mismo. $\blacksquare$
+**Demostración · [Proposición 10.9](https://aaramirez.github.io/mate-multivariante/10-discriminante.html#mv10-error).** Sea $s(x)=(\mu_1-\mu_2)^\top\Sigma^{-1}(x-\tfrac{\mu_1+\mu_2}2)$, que es lineal en $x$. Si $x\sim N(\mu_1,\Sigma)$, $s$ es normal con media $(\mu_1-\mu_2)^\top\Sigma^{-1}\tfrac{\mu_1-\mu_2}2=\Delta^2/2$ y varianza $(\mu_1-\mu_2)^\top\Sigma^{-1}\Sigma\Sigma^{-1}(\mu_1-\mu_2)=\Delta^2$. Se clasifica mal al grupo 1 cuando $s<0$: $P=\Phi\bigl(\frac{0-\Delta^2/2}{\Delta}\bigr)=\Phi(-\Delta/2)$. Por simetría el error del grupo 2 es el mismo.
 
 ∎
 
@@ -4748,7 +4748,7 @@ $$
 c^\top Kd=\sum_k\rho_k\,(c^\top p_k)(q_k^\top d)\le\rho_1\sum_k|c^\top p_k|\,|q_k^\top d|\le\rho_1,
 $$
 
-por Cauchy-Schwarz sobre los coeficientes (cada vector tiene norma $1$ en la base ortonormal $p_k$ o $q_k$), con igualdad en $c=p_1$, $d=q_1$. El máximo es $\rho_1$. Para los pares siguientes, que $U$ sea incorrelacionada con $U_1$ es $a^\top\Sigma_{11}a_1=c^\top p_1=0$ y lo mismo para $V$; el mismo argumento sobre el complemento ortogonal da $\rho_2$ en $(p_2,q_2)$, y así sucesivamente. Por último, $\operatorname{cov}(U_j,U_k)=a_j^\top\Sigma_{11}a_k=p_j^\top p_k=\delta_{jk}$, igual para $V$, y $\operatorname{cov}(U_j,V_k)=a_j^\top\Sigma_{12}b_k=p_j^\top Kq_k=\rho_k\delta_{jk}$. $\blacksquare$
+por Cauchy-Schwarz sobre los coeficientes (cada vector tiene norma $1$ en la base ortonormal $p_k$ o $q_k$), con igualdad en $c=p_1$, $d=q_1$. El máximo es $\rho_1$. Para los pares siguientes, que $U$ sea incorrelacionada con $U_1$ es $a^\top\Sigma_{11}a_1=c^\top p_1=0$ y lo mismo para $V$; el mismo argumento sobre el complemento ortogonal da $\rho_2$ en $(p_2,q_2)$, y así sucesivamente. Por último, $\operatorname{cov}(U_j,U_k)=a_j^\top\Sigma_{11}a_k=p_j^\top p_k=\delta_{jk}$, igual para $V$, y $\operatorname{cov}(U_j,V_k)=a_j^\top\Sigma_{12}b_k=p_j^\top Kq_k=\rho_k\delta_{jk}$.
 
 ∎
 
@@ -4798,13 +4798,13 @@ Con $n$ objetos y una tabla simétrica $D=(d_{ij})$ de distancias, con ceros en 
 
 **Lema 11.4** (el doble centrado da la matriz de Gram). Si $d_{ij}^2=|x_i-x_j|^2$ para puntos $x_i\in\mathbb R^k$ y $X$ es la matriz $n\times k$ con filas $x_i$, entonces $B=-\tfrac12J\,D^{(2)}J=(JX)(JX)^\top$, la matriz de Gram de los puntos centrados. Aquí $D^{(2)}=(d_{ij}^2)$.
 
-**Demostración · [Lema 11.4](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-doblecentrado).** Con $q_i=|x_i|^2$, $D^{(2)}=q\mathbf 1^\top+\mathbf 1q^\top-2XX^\top$. Como $\mathbf 1^\top J=0$ y $J\mathbf 1=0$, $J(q\mathbf 1^\top)J=(Jq)(\mathbf 1^\top J)=0$ y $J(\mathbf 1q^\top)J=(J\mathbf 1)(q^\top J)=0$. Queda $JD^{(2)}J=-2JXX^\top J$, y $B=JXX^\top J=(JX)(JX)^\top$. $\blacksquare$
+**Demostración · [Lema 11.4](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-doblecentrado).** Con $q_i=|x_i|^2$, $D^{(2)}=q\mathbf 1^\top+\mathbf 1q^\top-2XX^\top$. Como $\mathbf 1^\top J=0$ y $J\mathbf 1=0$, $J(q\mathbf 1^\top)J=(Jq)(\mathbf 1^\top J)=0$ y $J(\mathbf 1q^\top)J=(J\mathbf 1)(q^\top J)=0$. Queda $JD^{(2)}J=-2JXX^\top J$, y $B=JXX^\top J=(JX)(JX)^\top$.
 
 ∎
 
 **Teorema 11.5** (Torgerson). Una tabla $D$ de distancias viene de puntos de un espacio euclídeo si y solo si $B=-\tfrac12JD^{(2)}J$ es semidefinida positiva. En ese caso, con $B=V\Lambda V^\top$ y $r$ valores propios positivos, la matriz $X=V_r\Lambda_r^{1/2}$ tiene filas centradas con distancias $d_{ij}$, y cualquier otra configuración con las mismas distancias y centrada es $XQ$ con $Q$ ortogonal: la solución es única **salvo giros y reflejos** (y traslación).
 
-**Demostración · [Teorema 11.5](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-torgerson).** Si $D$ viene de puntos, el lema da $B=(JX)(JX)^\top\succeq0$. Al revés, sea $B\succeq0$ y $X=V_r\Lambda_r^{1/2}$, de modo que $XX^\top=B$. Con $r_i$ la media de la fila $i$ de $D^{(2)}$ y $m$ la media global, $B_{ij}=-\tfrac12(d_{ij}^2-r_i-r_j+m)$; entonces $B_{ii}=r_i-\tfrac m2$ y $B_{ii}+B_{jj}-2B_{ij}=r_i+r_j-m+(d_{ij}^2-r_i-r_j+m)=d_{ij}^2$. Pero $B_{ii}+B_{jj}-2B_{ij}=|x_i-x_j|^2$ para las filas de $X$, de modo que las distancias coinciden. Unicidad: si $Y$ ($n\times r$) es otra configuración centrada con las mismas distancias, el lema da $YY^\top=B=XX^\top$. Como $X$ tiene rango columna completo, $Q=X^+Y$ cumple $XQ=Y$ (las columnas de $Y$ están en el espacio de las de $X$) y $QQ^\top=X^+YY^\top(X^+)^\top=X^+XX^\top(X^+)^\top=I$. $\blacksquare$
+**Demostración · [Teorema 11.5](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-torgerson).** Si $D$ viene de puntos, el lema da $B=(JX)(JX)^\top\succeq0$. Al revés, sea $B\succeq0$ y $X=V_r\Lambda_r^{1/2}$, de modo que $XX^\top=B$. Con $r_i$ la media de la fila $i$ de $D^{(2)}$ y $m$ la media global, $B_{ij}=-\tfrac12(d_{ij}^2-r_i-r_j+m)$; entonces $B_{ii}=r_i-\tfrac m2$ y $B_{ii}+B_{jj}-2B_{ij}=r_i+r_j-m+(d_{ij}^2-r_i-r_j+m)=d_{ij}^2$. Pero $B_{ii}+B_{jj}-2B_{ij}=|x_i-x_j|^2$ para las filas de $X$, de modo que las distancias coinciden. Unicidad: si $Y$ ($n\times r$) es otra configuración centrada con las mismas distancias, el lema da $YY^\top=B=XX^\top$. Como $X$ tiene rango columna completo, $Q=X^+Y$ cumple $XQ=Y$ (las columnas de $Y$ están en el espacio de las de $X$) y $QQ^\top=X^+YY^\top(X^+)^\top=X^+XX^\top(X^+)^\top=I$.
 
 ∎
 
@@ -4844,7 +4844,7 @@ El mapa que sale está girado unos $78^\circ$ respecto de la realidad, que es la
 
 **Proposición 11.6** (escalamiento clásico y ACP). Sea $Z$ ($n\times p$) centrada y $D$ la tabla de distancias euclídeas entre sus filas. Entonces $B=ZZ^\top$, los valores propios no nulos de $B$ son $n$ veces los del ACP de $Z$ (con pesos $1/n$) y las coordenadas de Torgerson son las componentes principales.
 
-**Demostración · [Proposición 11.6](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-acp).** Por el lema, $B=(JZ)(JZ)^\top=ZZ^\top$ porque $Z$ ya está centrada. Con la SVD $Z=USV^\top$, $B=US^2U^\top$ y las coordenadas de Torgerson son $US=ZV$, que son las componentes principales. Los valores propios del ACP son los de $Z^\top Z/n$, es decir, $s_k^2/n$; los de $B$ son $s_k^2$. $\blacksquare$
+**Demostración · [Proposición 11.6](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-acp).** Por el lema, $B=(JZ)(JZ)^\top=ZZ^\top$ porque $Z$ ya está centrada. Con la SVD $Z=USV^\top$, $B=US^2U^\top$ y las coordenadas de Torgerson son $US=ZV$, que son las componentes principales. Los valores propios del ACP son los de $Z^\top Z/n$, es decir, $s_k^2/n$; los de $B$ son $s_k^2$.
 
 ∎
 
@@ -4900,7 +4900,7 @@ Dos de las filas son un resultado, no una definición, y se demuestran con lo qu
 
 **Proposición 11.7** (el discriminante es una correlación canónica). Sea $Y_1=Z$ ($n\times p$) y $Y_2$ la matriz de $K-1$ indicadoras de los grupos (centradas). Entonces las correlaciones canónicas cumplen $\rho_k^2=\lambda_k/(1+\lambda_k)$, con $\lambda_k$ los valores propios de $W^{-1}B$, y las variables canónicas de $Z$ son los ejes discriminantes.
 
-**Demostración · [Proposición 11.7](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-disc).** Los $\rho_k^2$ son los valores propios de $\Sigma_{11}^{-1}\Sigma_{12}\Sigma_{22}^{-1}\Sigma_{21}$ con $\Sigma_{11}=T/n$. El producto $\Sigma_{12}\Sigma_{22}^{-1}\Sigma_{21}$ es la covarianza de lo que se explica de $Z$ al regresar sobre las indicadoras, que son los centros de cada grupo: es $B/n$. Entonces $\rho_k^2$ son los valores propios de $T^{-1}B$. Como $T=B+W$, $T^{-1}B=(I+W^{-1}B)^{-1}W^{-1}B$, de valores propios $\lambda/(1+\lambda)$. Los vectores son los mismos que los de $W^{-1}B$. $\blacksquare$
+**Demostración · [Proposición 11.7](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-disc).** Los $\rho_k^2$ son los valores propios de $\Sigma_{11}^{-1}\Sigma_{12}\Sigma_{22}^{-1}\Sigma_{21}$ con $\Sigma_{11}=T/n$. El producto $\Sigma_{12}\Sigma_{22}^{-1}\Sigma_{21}$ es la covarianza de lo que se explica de $Z$ al regresar sobre las indicadoras, que son los centros de cada grupo: es $B/n$. Entonces $\rho_k^2$ son los valores propios de $T^{-1}B$. Como $T=B+W$, $T^{-1}B=(I+W^{-1}B)^{-1}W^{-1}B$, de valores propios $\lambda/(1+\lambda)$. Los vectores son los mismos que los de $W^{-1}B$.
 
 ∎
 

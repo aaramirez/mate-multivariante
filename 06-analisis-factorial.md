@@ -41,7 +41,7 @@ $$
 
 y la varianza de cada indicador se parte en $\sigma_{jj}=h_j^2+\psi_j$, con $h_j^2=\sum_m\ell_{jm}^2$.
 
-**Demostración · [Proposición 6.1](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#mv06-prop-sigma).** Como $z=L f+e$ y $f,e$ tienen media 0, $\Sigma=E(zz^\top)=L E(ff^\top)L^\top+L E(fe^\top)+E(ef^\top)L^\top+E(ee^\top)$. Los términos cruzados valen 0 porque $f$ y $e$ no están correlacionados; $E(ff^\top)=I$ y $E(ee^\top)=\Psi$. Queda $LL^\top+\Psi$. La entrada $(j,j)$ es $\sum_m\ell_{jm}^2+\psi_j$. $\blacksquare$
+**Demostración · [Proposición 6.1](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#mv06-prop-sigma).** Como $z=L f+e$ y $f,e$ tienen media 0, $\Sigma=E(zz^\top)=L E(ff^\top)L^\top+L E(fe^\top)+E(ef^\top)L^\top+E(ee^\top)$. Los términos cruzados valen 0 porque $f$ y $e$ no están correlacionados; $E(ff^\top)=I$ y $E(ee^\top)=\Psi$. Queda $LL^\top+\Psi$. La entrada $(j,j)$ es $\sum_m\ell_{jm}^2+\psi_j$.
 
 ∎
 
@@ -75,7 +75,7 @@ $$
 
 y $z=L^*f^*+e$ con $f^*=Q^\top f$ cumple los mismos supuestos. Las comunalidades y las unicidades no cambian.
 
-**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#mv06-prop-rotacion).** $L^*L^{*\top}=L QQ^\top L^\top=LL^\top$, de modo que sumando $\Psi$ se recupera $\Sigma$. Además $L^*f^*=L QQ^\top f=L f$, y $\operatorname{Var}f^*=Q^\top Q=I$, con $f^*$ no correlacionado con $e$. La comunalidad es la entrada diagonal de $L^*L^{*\top}$, igual a la de $LL^\top$. $\blacksquare$
+**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#mv06-prop-rotacion).** $L^*L^{*\top}=L QQ^\top L^\top=LL^\top$, de modo que sumando $\Psi$ se recupera $\Sigma$. Además $L^*f^*=L QQ^\top f=L f$, y $\operatorname{Var}f^*=Q^\top Q=I$, con $f^*$ no correlacionado con $e$. La comunalidad es la entrada diagonal de $L^*L^{*\top}$, igual a la de $LL^\top$.
 
 ∎
 
@@ -175,7 +175,7 @@ $$
 
 de modo que la componente principal **infla** el peso de los indicadores de mayor unicidad.
 
-**Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#mv06-prop-acpaf).** De $Ru=\mu u$: $\ell(\ell^\top u)+\Psi u=\mu u$, es decir, $(\mu I-\Psi)u=(\ell^\top u)\,\ell$. Aquí $\mu>\max_j\psi_j$: el mayor valor propio de una matriz simétrica es al menos cada una de sus entradas diagonales, así que $\mu\ge R_{jj}=\ell_j^2+\psi_j>\psi_j$ para todo $j$, porque se supone $\ell_j\ne0$ (un indicador sin carga no pertenece al factor). Entonces $\mu I-\Psi$ es invertible y $u=(\ell^\top u)(\mu I-\Psi)^{-1}\ell$, que es [(6.5)](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#eq:mv06-acpaf) componente a componente. Además $\ell^\top u\ne0$: si fuera $0$, saldría $(\mu I-\Psi)u=0$ y $u=0$, que no es un vector propio. En (a) el denominador es el mismo para todo $j$ y $u\propto\ell$. $\blacksquare$
+**Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#mv06-prop-acpaf).** De $Ru=\mu u$: $\ell(\ell^\top u)+\Psi u=\mu u$, es decir, $(\mu I-\Psi)u=(\ell^\top u)\,\ell$. Aquí $\mu>\max_j\psi_j$: el mayor valor propio de una matriz simétrica es al menos cada una de sus entradas diagonales, así que $\mu\ge R_{jj}=\ell_j^2+\psi_j>\psi_j$ para todo $j$, porque se supone $\ell_j\ne0$ (un indicador sin carga no pertenece al factor). Entonces $\mu I-\Psi$ es invertible y $u=(\ell^\top u)(\mu I-\Psi)^{-1}\ell$, que es [(6.5)](https://aaramirez.github.io/mate-multivariante/06-analisis-factorial.html#eq:mv06-acpaf) componente a componente. Además $\ell^\top u\ne0$: si fuera $0$, saldría $(\mu I-\Psi)u=0$ y $u=0$, que no es un vector propio. En (a) el denominador es el mismo para todo $j$ y $u\propto\ell$.
 
 ∎
 

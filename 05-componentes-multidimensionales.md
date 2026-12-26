@@ -27,7 +27,7 @@ Una nube de puntos con covarianza $\Sigma$ de $2\times2$ (definida positiva) tie
 
 **Proposición 5.2** (los ejes de la elipse). Los ejes de la elipse $x^\top\Sigma^{-1}x=c^2$ son las rectas generadas por los vectores propios de $\Sigma$, y sus semiejes miden $c\sqrt{\lambda_1}$ y $c\sqrt{\lambda_2}$. El eje mayor forma con el eje $x$ el ángulo $\theta$ dado por $\tan2\theta=2\sigma_{xy}/(\sigma_{xx}-\sigma_{yy})$. Si $\lambda_1=\lambda_2$ (es decir, $\sigma_{xx}=\sigma_{yy}$ y $\sigma_{xy}=0$), la elipse es un círculo y todas las direcciones son ejes.
 
-**Demostración · [Proposición 5.2](https://aaramirez.github.io/mate-multivariante/05-componentes-multidimensionales.html#mv05-elipse).** Con $\Sigma=U\Lambda U^\top$, el cambio $y=U^\top x$ lleva la ecuación a $y_1^2/\lambda_1+y_2^2/\lambda_2=c^2$, una elipse con semiejes $c\sqrt{\lambda_i}$ sobre los ejes $y_i$, o sea, sobre las direcciones $u_i$. Para el ángulo, la varianza en la dirección $\theta$ es $f(\theta)=\sigma_{xx}\cos^2\theta+2\sigma_{xy}\sin\theta\cos\theta+\sigma_{yy}\sin^2\theta$, y su derivada, $f'(\theta)=-(\sigma_{xx}-\sigma_{yy})\sin2\theta+2\sigma_{xy}\cos2\theta$, se anula en $\tan2\theta=2\sigma_{xy}/(\sigma_{xx}-\sigma_{yy})$, lo que da los dos ángulos extremos, separados $90^\circ$. Si $\sigma_{xx}=\sigma_{yy}$ y $\sigma_{xy}=0$, $f$ es constante y no hay un ángulo preferido. $\blacksquare$
+**Demostración · [Proposición 5.2](https://aaramirez.github.io/mate-multivariante/05-componentes-multidimensionales.html#mv05-elipse).** Con $\Sigma=U\Lambda U^\top$, el cambio $y=U^\top x$ lleva la ecuación a $y_1^2/\lambda_1+y_2^2/\lambda_2=c^2$, una elipse con semiejes $c\sqrt{\lambda_i}$ sobre los ejes $y_i$, o sea, sobre las direcciones $u_i$. Para el ángulo, la varianza en la dirección $\theta$ es $f(\theta)=\sigma_{xx}\cos^2\theta+2\sigma_{xy}\sin\theta\cos\theta+\sigma_{yy}\sin^2\theta$, y su derivada, $f'(\theta)=-(\sigma_{xx}-\sigma_{yy})\sin2\theta+2\sigma_{xy}\cos2\theta$, se anula en $\tan2\theta=2\sigma_{xy}/(\sigma_{xx}-\sigma_{yy})$, lo que da los dos ángulos extremos, separados $90^\circ$. Si $\sigma_{xx}=\sigma_{yy}$ y $\sigma_{xy}=0$, $f$ es constante y no hay un ángulo preferido.
 
 ∎
 
@@ -65,7 +65,7 @@ $$
 \sum_{i}\lambda_ic_i-\sum_{i\le k}\lambda_i=\sum_{i\le k}\lambda_i(c_i-1)+\sum_{i>k}\lambda_ic_i\le\lambda_k\sum_{i\le k}(c_i-1)+\lambda_{k+1}\sum_{i>k}c_i,
 $$
 
-porque $c_i-1\le0$ y $\lambda_i\ge\lambda_k$ si $i\le k$, y $\lambda_i\le\lambda_{k+1}$ si $i>k$. Como $\sum_{i\le k}(c_i-1)=-\sum_{i>k}c_i$, el lado derecho es $(\lambda_{k+1}-\lambda_k)\sum_{i>k}c_i\le0$. Esto prueba la desigualdad. Si $\lambda_k>\lambda_{k+1}$, la igualdad exige $\sum_{i>k}c_i=0$: las filas $k+1,\dots,p$ de $W_0$ son cero, o sea $Q$ es combinación de $u_1,\dots,u_k$, y como tiene $k$ columnas independientes, genera ese subespacio. $\blacksquare$
+porque $c_i-1\le0$ y $\lambda_i\ge\lambda_k$ si $i\le k$, y $\lambda_i\le\lambda_{k+1}$ si $i>k$. Como $\sum_{i\le k}(c_i-1)=-\sum_{i>k}c_i$, el lado derecho es $(\lambda_{k+1}-\lambda_k)\sum_{i>k}c_i\le0$. Esto prueba la desigualdad. Si $\lambda_k>\lambda_{k+1}$, la igualdad exige $\sum_{i>k}c_i=0$: las filas $k+1,\dots,p$ de $W_0$ son cero, o sea $Q$ es combinación de $u_1,\dots,u_k$, y como tiene $k$ columnas independientes, genera ese subespacio.
 
 ∎
 
@@ -93,7 +93,7 @@ $$
 \dim G(k,p)=\tfrac{p(p-1)}2-\tfrac{k(k-1)}2-\tfrac{(p-k)(p-k-1)}2=\tfrac{2pk-2k^2}2=k(p-k).
 $$
 
-Para las gráficas: si $W\cap E^\perp=\{0\}$, la proyección ortogonal $\pi_E:W\to E$ es inyectiva y, por dimensión, un isomorfismo; entonces cada $x\in E$ tiene un único $w\in W$ con $\pi_E(w)=x$, y $A=\pi_{E^\perp}\circ(\pi_E|_W)^{-1}$ es una matriz de $(p-k)\times k$ con $W=W(A)$. Recíprocamente, cada $A$ da un plano así. $\blacksquare$
+Para las gráficas: si $W\cap E^\perp=\{0\}$, la proyección ortogonal $\pi_E:W\to E$ es inyectiva y, por dimensión, un isomorfismo; entonces cada $x\in E$ tiene un único $w\in W$ con $\pi_E(w)=x$, y $A=\pi_{E^\perp}\circ(\pi_E|_W)^{-1}$ es una matriz de $(p-k)\times k$ con $W=W(A)$. Recíprocamente, cada $A$ da un plano así.
 
 ∎
 
@@ -123,7 +123,7 @@ $$
 \mathcal I(W(A))=\operatorname{tr}\Sigma_{11}+2\operatorname{tr}(\Sigma_{12}A)+\bigl[\operatorname{tr}(AA^\top\Sigma_{22})-\operatorname{tr}(A^\top A\,\Sigma_{11})\bigr]+\cdots
 $$
 
-El término de primer orden es nulo para toda $A$ si y solo si $\Sigma_{12}=0$, es decir, si $\Sigma E\subseteq E$ (invariante). En ese caso, con la base de vectores propios, $\Sigma_{11}=\operatorname{diag}(\lambda_i)_{i\in S}$ y $\Sigma_{22}=\operatorname{diag}(\lambda_j)_{j\notin S}$, y el término de segundo orden es $\sum_{i\in S,\,j\notin S}(\lambda_j-\lambda_i)A_{ji}^2$. $\blacksquare$
+El término de primer orden es nulo para toda $A$ si y solo si $\Sigma_{12}=0$, es decir, si $\Sigma E\subseteq E$ (invariante). En ese caso, con la base de vectores propios, $\Sigma_{11}=\operatorname{diag}(\lambda_i)_{i\in S}$ y $\Sigma_{22}=\operatorname{diag}(\lambda_j)_{j\notin S}$, y el término de segundo orden es $\sum_{i\in S,\,j\notin S}(\lambda_j-\lambda_i)A_{ji}^2$.
 
 ∎
 
@@ -147,7 +147,7 @@ Para saber si el plano 1-2 de una remuestra es parecido al de la tabla completa,
 
 **Teorema 5.6** (ángulos principales por la SVD). Los cosenos de los ángulos principales son los valores singulares de $Q_1^\top Q_2$: $\cos\theta_i=\sigma_i(Q_1^\top Q_2)$. No dependen de las bases elegidas.
 
-**Demostración · [Teorema 5.6](https://aaramirez.github.io/mate-multivariante/05-componentes-multidimensionales.html#mv05-angulos).** Un vector unitario de $W_1$ es $Q_1a$ y uno de $W_2$ es $Q_2b$, con $\|a\|=\|b\|=1$. Su coseno es $a^\top(Q_1^\top Q_2)b$, y el máximo de esa expresión sobre $a$ y $b$ unitarios es el mayor valor singular de $M=Q_1^\top Q_2$, por la SVD $M=U\operatorname{diag}(s_i)V^\top$: se alcanza en $a=u_1$, $b=v_1$. Entonces $\cos\theta_1=s_1$. Para el siguiente, se pide $a\perp u_1$ y $b\perp v_1$, y el mismo argumento da $s_2$, y así hasta $s_k$. Si se cambia la base ($Q_i\to Q_iO_i$ con $O_i$ ortogonal), $M\to O_1^\top MO_2$, que tiene los mismos valores singulares. $\blacksquare$
+**Demostración · [Teorema 5.6](https://aaramirez.github.io/mate-multivariante/05-componentes-multidimensionales.html#mv05-angulos).** Un vector unitario de $W_1$ es $Q_1a$ y uno de $W_2$ es $Q_2b$, con $\|a\|=\|b\|=1$. Su coseno es $a^\top(Q_1^\top Q_2)b$, y el máximo de esa expresión sobre $a$ y $b$ unitarios es el mayor valor singular de $M=Q_1^\top Q_2$, por la SVD $M=U\operatorname{diag}(s_i)V^\top$: se alcanza en $a=u_1$, $b=v_1$. Entonces $\cos\theta_1=s_1$. Para el siguiente, se pide $a\perp u_1$ y $b\perp v_1$, y el mismo argumento da $s_2$, y así hasta $s_k$. Si se cambia la base ($Q_i\to Q_iO_i$ con $O_i$ ortogonal), $M\to O_1^\top MO_2$, que tiene los mismos valores singulares.
 
 ∎
 

@@ -51,7 +51,7 @@ La concordancia simple es una distancia euclídea disfrazada, y eso permite usar
 
 **Proposición 9.3** (la concordancia simple es euclídea). Para $x,y\in\{0,1\}^p$, $\ \|x-y\|^2=b+c=p\,(1-S_{sm})$. Por tanto $1-S_{sm}=\|x-y\|^2/p$ y $\sqrt{1-S_{sm}}$ es una distancia euclídea (la de $x/\sqrt p$ a $y/\sqrt p$).
 
-**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-sm-euclidea).** En cada coordenada $(x_j-y_j)^2$ vale 1 si las marcas difieren y 0 si coinciden. Las que difieren son las $b$ en que $x_j=1,y_j=0$ y las $c$ en que $x_j=0,y_j=1$, así que $\|x-y\|^2=b+c$. Como $a+b+c+d=p$, $b+c=p-(a+d)=p\,(1-S_{sm})$. $\blacksquare$
+**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-sm-euclidea).** En cada coordenada $(x_j-y_j)^2$ vale 1 si las marcas difieren y 0 si coinciden. Las que difieren son las $b$ en que $x_j=1,y_j=0$ y las $c$ en que $x_j=0,y_j=1$, así que $\|x-y\|^2=b+c$. Como $a+b+c+d=p$, $b+c=p-(a+d)=p\,(1-S_{sm})$.
 
 ∎
 
@@ -65,7 +65,7 @@ $$
 1-\frac{|x-y|}{R}=\frac1R\int_0^R\Bigl(\mathbf 1[x>t]\,\mathbf 1[y>t]+\mathbf 1[x\le t]\,\mathbf 1[y\le t]\Bigr)dt,
 $$
 
-un producto interno en $L^2[0,R]$. Con los vectores $\varphi_i$ así formados (concatenados y reescalados por $1/\sqrt p$), $S_{ii'}=\langle\varphi_i,\varphi_{i'}\rangle$ y $S_{ii}=1$, de donde $\|\varphi_i-\varphi_{i'}\|^2=S_{ii}+S_{i'i'}-2S_{ii'}=2(1-S_{ii'})$. $\blacksquare$
+un producto interno en $L^2[0,R]$. Con los vectores $\varphi_i$ así formados (concatenados y reescalados por $1/\sqrt p$), $S_{ii'}=\langle\varphi_i,\varphi_{i'}\rangle$ y $S_{ii}=1$, de donde $\|\varphi_i-\varphi_{i'}\|^2=S_{ii}+S_{i'i'}-2S_{ii'}=2(1-S_{ii'})$.
 
 ∎
 
@@ -81,7 +81,7 @@ $$
 d_q^2(i,i')=\sum_{k\le q}(F_{ik}-F_{i'k})^2=d^2(i,i')-\sum_{k>q}(F_{ik}-F_{i'k})^2\ \le\ d^2(i,i').\tag{9.2}
 $$
 
-**Demostración · [Proposición 9.5](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-ejes).** Una matriz ortogonal conserva la norma: $\|(Z_i-Z_{i'})U\|^2=(Z_i-Z_{i'})UU^\top(Z_i-Z_{i'})^\top=\|Z_i-Z_{i'}\|^2$. Escribir ese cuadrado coordenada por coordenada y pasar al otro miembro los términos $k>q$ da [(9.2)](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#eq:mv09-trunca); todos son cuadrados, luego no negativos. $\blacksquare$
+**Demostración · [Proposición 9.5](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-ejes).** Una matriz ortogonal conserva la norma: $\|(Z_i-Z_{i'})U\|^2=(Z_i-Z_{i'})UU^\top(Z_i-Z_{i'})^\top=\|Z_i-Z_{i'}\|^2$. Escribir ese cuadrado coordenada por coordenada y pasar al otro miembro los términos $k>q$ da [(9.2)](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#eq:mv09-trunca); todos son cuadrados, luego no negativos.
 
 ∎
 
@@ -160,7 +160,7 @@ $$
 \|x_i-g\|^2=\|x_i-g_h\|^2+\|g_h-g\|^2+2\,\langle x_i-g_h,\ g_h-g\rangle .
 $$
 
-Se suma sobre $i\in C_h$. El último término da $2\bigl\langle\sum_{i\in C_h}(x_i-g_h),\,g_h-g\bigr\rangle=0$, porque $\sum_{i\in C_h}(x_i-g_h)=n_hg_h-n_hg_h=0$ (el centro de un grupo es el punto respecto del cual la suma de las desviaciones se anula). Queda $\sum_{i\in C_h}\|x_i-g\|^2=\sum_{i\in C_h}\|x_i-g_h\|^2+n_h\|g_h-g\|^2$. Sumando sobre los $k$ grupos, el primer miembro es $T$ y el segundo es $W+B$. $\blacksquare$
+Se suma sobre $i\in C_h$. El último término da $2\bigl\langle\sum_{i\in C_h}(x_i-g_h),\,g_h-g\bigr\rangle=0$, porque $\sum_{i\in C_h}(x_i-g_h)=n_hg_h-n_hg_h=0$ (el centro de un grupo es el punto respecto del cual la suma de las desviaciones se anula). Queda $\sum_{i\in C_h}\|x_i-g\|^2=\sum_{i\in C_h}\|x_i-g_h\|^2+n_h\|g_h-g\|^2$. Sumando sobre los $k$ grupos, el primer miembro es $T$ y el segundo es $W+B$.
 
 ∎
 
@@ -182,7 +182,7 @@ Por grupo, con $k=3$, la inercia dentro es 189,41 (las 24 cálidas), 153,47 (las
 
 **Corolario 9.7** (refinar baja la inercia de dentro). Si $P'$ refina a $P$ (cada grupo de $P'$ está dentro de uno de $P$), entonces $W(P')\le W(P)$ y $B(P')\ge B(P)$. En particular, $W$ no puede servir para elegir $k$: siempre baja al subir $k$, hasta $0$ con $n$ grupos.
 
-**Demostración · [Corolario 9.7](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-refina).** Un grupo $C$ de $P$ se parte en subgrupos $C_1,\dots,C_m$ de $P'$. Aplicando Huygens al conjunto $C$ como si fuera toda la nube, su inercia respecto de su centro es la suma de las inercias de los $C_j$ respecto de sus centros más la inercia entre esos centros, que es no negativa. Sumando sobre los grupos de $P$ resulta $W(P)=W(P')+(\text{algo}\ge0)$. Como $T=B+W$ no cambia, $B$ sube lo mismo. $\blacksquare$
+**Demostración · [Corolario 9.7](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-refina).** Un grupo $C$ de $P$ se parte en subgrupos $C_1,\dots,C_m$ de $P'$. Aplicando Huygens al conjunto $C$ como si fuera toda la nube, su inercia respecto de su centro es la suma de las inercias de los $C_j$ respecto de sus centros más la inercia entre esos centros, que es no negativa. Sumando sobre los grupos de $P$ resulta $W(P)=W(P')+(\text{algo}\ge0)$. Como $T=B+W$ no cambia, $B$ sube lo mismo.
 
 ∎
 
@@ -215,7 +215,7 @@ $$
 Como $g_a-g_c=\frac{n_{a'}}{n_a+n_{a'}}(g_a-g_{a'})$ y $g_{a'}-g_c=\frac{n_a}{n_a+n_{a'}}(g_{a'}-g_a)$,
 
 $$
-\Delta I=\frac{n_an_{a'}^2+n_{a'}n_a^2}{(n_a+n_{a'})^2}\|g_a-g_{a'}\|^2=\frac{n_an_{a'}}{n_a+n_{a'}}\|g_a-g_{a'}\|^2. \qquad\blacksquare
+\Delta I=\frac{n_an_{a'}^2+n_{a'}n_a^2}{(n_a+n_{a'})^2}\|g_a-g_{a'}\|^2=\frac{n_an_{a'}}{n_a+n_{a'}}\|g_a-g_{a'}\|^2.
 $$
 
 ∎
@@ -247,7 +247,7 @@ Se repite hasta que ninguna ciudad cambie de grupo. Cada paso tiene su demostrac
 
 **Teorema 9.9** (k-medias baja la inercia y termina). Cada paso del algoritmo de Lloyd deja $J$ igual o menor. Si en un paso algún grupo cambia, $J$ baja estrictamente (con la regla de que una ciudad empatada se queda en su grupo). Por tanto el algoritmo termina en un número finito de pasos, en una partición que es un **punto fijo**: sus centros son los centros de gravedad de sus grupos y cada ciudad está en el grupo de su centro más cercano.
 
-**Demostración · [Teorema 9.9](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-kmedias).** *Asignar.* Con los centros fijos, $J=\sum_i\|x_i-c_{\pi(i)}\|^2$ y cada sumando es mínimo cuando $\pi(i)$ es el centro más cercano; mover una ciudad a un centro más cercano no puede subir su término, y si lo hace a uno estrictamente más cercano, lo baja. *Recalcular.* Con los grupos fijos, para cualquier punto $c$, por Huygens aplicado al grupo $C_h$ (con $c$ en lugar del centro global), $\sum_{i\in C_h}\|x_i-c\|^2=\sum_{i\in C_h}\|x_i-g_h\|^2+n_h\|g_h-c\|^2\ge\sum_{i\in C_h}\|x_i-g_h\|^2$, con igualdad solo si $c=g_h$: el centro de gravedad es el mejor centro posible, y reemplazarlo no sube $J$. Así $J$ no sube en ningún paso. Si en un paso de asignar cambia algún grupo, alguna ciudad pasa a un centro estrictamente más cercano y $J$ baja; entonces no se repite ninguna partición. Como hay un número finito de particiones, el algoritmo termina, y en la última vuelta no cambió ninguna asignación: ese es el punto fijo. $\blacksquare$
+**Demostración · [Teorema 9.9](https://aaramirez.github.io/mate-multivariante/09-conglomerados.html#mv09-kmedias).** *Asignar.* Con los centros fijos, $J=\sum_i\|x_i-c_{\pi(i)}\|^2$ y cada sumando es mínimo cuando $\pi(i)$ es el centro más cercano; mover una ciudad a un centro más cercano no puede subir su término, y si lo hace a uno estrictamente más cercano, lo baja. *Recalcular.* Con los grupos fijos, para cualquier punto $c$, por Huygens aplicado al grupo $C_h$ (con $c$ en lugar del centro global), $\sum_{i\in C_h}\|x_i-c\|^2=\sum_{i\in C_h}\|x_i-g_h\|^2+n_h\|g_h-c\|^2\ge\sum_{i\in C_h}\|x_i-g_h\|^2$, con igualdad solo si $c=g_h$: el centro de gravedad es el mejor centro posible, y reemplazarlo no sube $J$. Así $J$ no sube en ningún paso. Si en un paso de asignar cambia algún grupo, alguna ciudad pasa a un centro estrictamente más cercano y $J$ baja; entonces no se repite ninguna partición. Como hay un número finito de particiones, el algoritmo termina, y en la última vuelta no cambió ninguna asignación: ese es el punto fijo.
 
 ∎
 

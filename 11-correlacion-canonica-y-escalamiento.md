@@ -47,7 +47,7 @@ $$
 c^\top Kd=\sum_k\rho_k\,(c^\top p_k)(q_k^\top d)\le\rho_1\sum_k|c^\top p_k|\,|q_k^\top d|\le\rho_1,
 $$
 
-por Cauchy-Schwarz sobre los coeficientes (cada vector tiene norma $1$ en la base ortonormal $p_k$ o $q_k$), con igualdad en $c=p_1$, $d=q_1$. El máximo es $\rho_1$. Para los pares siguientes, que $U$ sea incorrelacionada con $U_1$ es $a^\top\Sigma_{11}a_1=c^\top p_1=0$ y lo mismo para $V$; el mismo argumento sobre el complemento ortogonal da $\rho_2$ en $(p_2,q_2)$, y así sucesivamente. Por último, $\operatorname{cov}(U_j,U_k)=a_j^\top\Sigma_{11}a_k=p_j^\top p_k=\delta_{jk}$, igual para $V$, y $\operatorname{cov}(U_j,V_k)=a_j^\top\Sigma_{12}b_k=p_j^\top Kq_k=\rho_k\delta_{jk}$. $\blacksquare$
+por Cauchy-Schwarz sobre los coeficientes (cada vector tiene norma $1$ en la base ortonormal $p_k$ o $q_k$), con igualdad en $c=p_1$, $d=q_1$. El máximo es $\rho_1$. Para los pares siguientes, que $U$ sea incorrelacionada con $U_1$ es $a^\top\Sigma_{11}a_1=c^\top p_1=0$ y lo mismo para $V$; el mismo argumento sobre el complemento ortogonal da $\rho_2$ en $(p_2,q_2)$, y así sucesivamente. Por último, $\operatorname{cov}(U_j,U_k)=a_j^\top\Sigma_{11}a_k=p_j^\top p_k=\delta_{jk}$, igual para $V$, y $\operatorname{cov}(U_j,V_k)=a_j^\top\Sigma_{12}b_k=p_j^\top Kq_k=\rho_k\delta_{jk}$.
 
 ∎
 
@@ -97,13 +97,13 @@ Con $n$ objetos y una tabla simétrica $D=(d_{ij})$ de distancias, con ceros en 
 
 **Lema 11.4** (el doble centrado da la matriz de Gram). Si $d_{ij}^2=|x_i-x_j|^2$ para puntos $x_i\in\mathbb R^k$ y $X$ es la matriz $n\times k$ con filas $x_i$, entonces $B=-\tfrac12J\,D^{(2)}J=(JX)(JX)^\top$, la matriz de Gram de los puntos centrados. Aquí $D^{(2)}=(d_{ij}^2)$.
 
-**Demostración · [Lema 11.4](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-doblecentrado).** Con $q_i=|x_i|^2$, $D^{(2)}=q\mathbf 1^\top+\mathbf 1q^\top-2XX^\top$. Como $\mathbf 1^\top J=0$ y $J\mathbf 1=0$, $J(q\mathbf 1^\top)J=(Jq)(\mathbf 1^\top J)=0$ y $J(\mathbf 1q^\top)J=(J\mathbf 1)(q^\top J)=0$. Queda $JD^{(2)}J=-2JXX^\top J$, y $B=JXX^\top J=(JX)(JX)^\top$. $\blacksquare$
+**Demostración · [Lema 11.4](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-doblecentrado).** Con $q_i=|x_i|^2$, $D^{(2)}=q\mathbf 1^\top+\mathbf 1q^\top-2XX^\top$. Como $\mathbf 1^\top J=0$ y $J\mathbf 1=0$, $J(q\mathbf 1^\top)J=(Jq)(\mathbf 1^\top J)=0$ y $J(\mathbf 1q^\top)J=(J\mathbf 1)(q^\top J)=0$. Queda $JD^{(2)}J=-2JXX^\top J$, y $B=JXX^\top J=(JX)(JX)^\top$.
 
 ∎
 
 **Teorema 11.5** (Torgerson). Una tabla $D$ de distancias viene de puntos de un espacio euclídeo si y solo si $B=-\tfrac12JD^{(2)}J$ es semidefinida positiva. En ese caso, con $B=V\Lambda V^\top$ y $r$ valores propios positivos, la matriz $X=V_r\Lambda_r^{1/2}$ tiene filas centradas con distancias $d_{ij}$, y cualquier otra configuración con las mismas distancias y centrada es $XQ$ con $Q$ ortogonal: la solución es única **salvo giros y reflejos** (y traslación).
 
-**Demostración · [Teorema 11.5](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-torgerson).** Si $D$ viene de puntos, el lema da $B=(JX)(JX)^\top\succeq0$. Al revés, sea $B\succeq0$ y $X=V_r\Lambda_r^{1/2}$, de modo que $XX^\top=B$. Con $r_i$ la media de la fila $i$ de $D^{(2)}$ y $m$ la media global, $B_{ij}=-\tfrac12(d_{ij}^2-r_i-r_j+m)$; entonces $B_{ii}=r_i-\tfrac m2$ y $B_{ii}+B_{jj}-2B_{ij}=r_i+r_j-m+(d_{ij}^2-r_i-r_j+m)=d_{ij}^2$. Pero $B_{ii}+B_{jj}-2B_{ij}=|x_i-x_j|^2$ para las filas de $X$, de modo que las distancias coinciden. Unicidad: si $Y$ ($n\times r$) es otra configuración centrada con las mismas distancias, el lema da $YY^\top=B=XX^\top$. Como $X$ tiene rango columna completo, $Q=X^+Y$ cumple $XQ=Y$ (las columnas de $Y$ están en el espacio de las de $X$) y $QQ^\top=X^+YY^\top(X^+)^\top=X^+XX^\top(X^+)^\top=I$. $\blacksquare$
+**Demostración · [Teorema 11.5](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-torgerson).** Si $D$ viene de puntos, el lema da $B=(JX)(JX)^\top\succeq0$. Al revés, sea $B\succeq0$ y $X=V_r\Lambda_r^{1/2}$, de modo que $XX^\top=B$. Con $r_i$ la media de la fila $i$ de $D^{(2)}$ y $m$ la media global, $B_{ij}=-\tfrac12(d_{ij}^2-r_i-r_j+m)$; entonces $B_{ii}=r_i-\tfrac m2$ y $B_{ii}+B_{jj}-2B_{ij}=r_i+r_j-m+(d_{ij}^2-r_i-r_j+m)=d_{ij}^2$. Pero $B_{ii}+B_{jj}-2B_{ij}=|x_i-x_j|^2$ para las filas de $X$, de modo que las distancias coinciden. Unicidad: si $Y$ ($n\times r$) es otra configuración centrada con las mismas distancias, el lema da $YY^\top=B=XX^\top$. Como $X$ tiene rango columna completo, $Q=X^+Y$ cumple $XQ=Y$ (las columnas de $Y$ están en el espacio de las de $X$) y $QQ^\top=X^+YY^\top(X^+)^\top=X^+XX^\top(X^+)^\top=I$.
 
 ∎
 
@@ -143,7 +143,7 @@ El mapa que sale está girado unos $78^\circ$ respecto de la realidad, que es la
 
 **Proposición 11.6** (escalamiento clásico y ACP). Sea $Z$ ($n\times p$) centrada y $D$ la tabla de distancias euclídeas entre sus filas. Entonces $B=ZZ^\top$, los valores propios no nulos de $B$ son $n$ veces los del ACP de $Z$ (con pesos $1/n$) y las coordenadas de Torgerson son las componentes principales.
 
-**Demostración · [Proposición 11.6](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-acp).** Por el lema, $B=(JZ)(JZ)^\top=ZZ^\top$ porque $Z$ ya está centrada. Con la SVD $Z=USV^\top$, $B=US^2U^\top$ y las coordenadas de Torgerson son $US=ZV$, que son las componentes principales. Los valores propios del ACP son los de $Z^\top Z/n$, es decir, $s_k^2/n$; los de $B$ son $s_k^2$. $\blacksquare$
+**Demostración · [Proposición 11.6](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-acp).** Por el lema, $B=(JZ)(JZ)^\top=ZZ^\top$ porque $Z$ ya está centrada. Con la SVD $Z=USV^\top$, $B=US^2U^\top$ y las coordenadas de Torgerson son $US=ZV$, que son las componentes principales. Los valores propios del ACP son los de $Z^\top Z/n$, es decir, $s_k^2/n$; los de $B$ son $s_k^2$.
 
 ∎
 
@@ -199,7 +199,7 @@ Dos de las filas son un resultado, no una definición, y se demuestran con lo qu
 
 **Proposición 11.7** (el discriminante es una correlación canónica). Sea $Y_1=Z$ ($n\times p$) y $Y_2$ la matriz de $K-1$ indicadoras de los grupos (centradas). Entonces las correlaciones canónicas cumplen $\rho_k^2=\lambda_k/(1+\lambda_k)$, con $\lambda_k$ los valores propios de $W^{-1}B$, y las variables canónicas de $Z$ son los ejes discriminantes.
 
-**Demostración · [Proposición 11.7](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-disc).** Los $\rho_k^2$ son los valores propios de $\Sigma_{11}^{-1}\Sigma_{12}\Sigma_{22}^{-1}\Sigma_{21}$ con $\Sigma_{11}=T/n$. El producto $\Sigma_{12}\Sigma_{22}^{-1}\Sigma_{21}$ es la covarianza de lo que se explica de $Z$ al regresar sobre las indicadoras, que son los centros de cada grupo: es $B/n$. Entonces $\rho_k^2$ son los valores propios de $T^{-1}B$. Como $T=B+W$, $T^{-1}B=(I+W^{-1}B)^{-1}W^{-1}B$, de valores propios $\lambda/(1+\lambda)$. Los vectores son los mismos que los de $W^{-1}B$. $\blacksquare$
+**Demostración · [Proposición 11.7](https://aaramirez.github.io/mate-multivariante/11-correlacion-canonica-y-escalamiento.html#mv11-disc).** Los $\rho_k^2$ son los valores propios de $\Sigma_{11}^{-1}\Sigma_{12}\Sigma_{22}^{-1}\Sigma_{21}$ con $\Sigma_{11}=T/n$. El producto $\Sigma_{12}\Sigma_{22}^{-1}\Sigma_{21}$ es la covarianza de lo que se explica de $Z$ al regresar sobre las indicadoras, que son los centros de cada grupo: es $B/n$. Entonces $\rho_k^2$ son los valores propios de $T^{-1}B$. Como $T=B+W$, $T^{-1}B=(I+W^{-1}B)^{-1}W^{-1}B$, de valores propios $\lambda/(1+\lambda)$. Los vectores son los mismos que los de $W^{-1}B$.
 
 ∎
 

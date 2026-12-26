@@ -30,13 +30,13 @@ Un **grupo** (*group*) $G$ es un conjunto con una operación asociativa, un elem
 
 **Proposición 3.2** (las órbitas parten el conjunto). La relación $x\sim y$ si $y=g\cdot x$ para algún $g\in G$ es de equivalencia, y sus clases son las órbitas. En consecuencia, $E$ es la unión disjunta de las órbitas.
 
-**Demostración · [Proposición 3.2](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-orbitas).** Es reflexiva, porque $x=e\cdot x$. Es simétrica: si $y=g\cdot x$, entonces $g^{-1}\cdot y=g^{-1}\cdot(g\cdot x)=(g^{-1}g)\cdot x=x$. Es transitiva: si $y=g\cdot x$ y $z=h\cdot y$, entonces $z=(hg)\cdot x$. La clase de $x$ es $\{y: y\sim x\}=G\cdot x$. Dos clases de equivalencia o son iguales o son disjuntas. $\blacksquare$
+**Demostración · [Proposición 3.2](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-orbitas).** Es reflexiva, porque $x=e\cdot x$. Es simétrica: si $y=g\cdot x$, entonces $g^{-1}\cdot y=g^{-1}\cdot(g\cdot x)=(g^{-1}g)\cdot x=x$. Es transitiva: si $y=g\cdot x$ y $z=h\cdot y$, entonces $z=(hg)\cdot x$. La clase de $x$ es $\{y: y\sim x\}=G\cdot x$. Dos clases de equivalencia o son iguales o son disjuntas.
 
 ∎
 
 **Teorema 3.3** (órbita y estabilizador). Si $G$ es finito, para todo $x\in E$ se cumple $|G|=|G\cdot x|\cdot|G_x|$.
 
-**Demostración · [Teorema 3.3](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-orbita-estab).** La idea: la aplicación $g\mapsto g\cdot x$ cubre la órbita, y las veces que cubre cada punto son siempre las mismas. Es sobreyectiva por definición de órbita. Además, $g\cdot x=h\cdot x$ equivale a $h^{-1}g\cdot x=x$, es decir, a $h^{-1}g\in G_x$, o a $g\in hG_x$. Así, la preimagen de $h\cdot x$ es la clase lateral $hG_x$, que tiene $|G_x|$ elementos para todo punto de la órbita. $|G|$ es la suma, sobre los puntos de la órbita, de $|G_x|$. $\blacksquare$
+**Demostración · [Teorema 3.3](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-orbita-estab).** La idea: la aplicación $g\mapsto g\cdot x$ cubre la órbita, y las veces que cubre cada punto son siempre las mismas. Es sobreyectiva por definición de órbita. Además, $g\cdot x=h\cdot x$ equivale a $h^{-1}g\cdot x=x$, es decir, a $h^{-1}g\in G_x$, o a $g\in hG_x$. Así, la preimagen de $h\cdot x$ es la clase lateral $hG_x$, que tiene $|G_x|$ elementos para todo punto de la órbita. $|G|$ es la suma, sobre los puntos de la órbita, de $|G_x|$.
 
 ∎
 
@@ -54,13 +54,13 @@ que es lo que ocurre cuando se vuelven a medir las variables en otras unidades, 
 
 **Proposición 3.4** (la órbita afín es un subespacio de Rⁿ). Sea $Y=(I-\frac1n\mathbf 1\mathbf 1^\top)X$ la tabla centrada, de rango $p$ (columnas linealmente independientes). Otra tabla $X'$, de rango $p$ tras centrarla, está en la órbita afín de $X$ si y solo si las columnas de $Y$ y de $Y'$ generan el mismo subespacio de $\mathbb R^n$. Por tanto, las órbitas afines de nubes con $n$ puntos y $p$ variables corresponden a los subespacios de dimensión $p$ contenidos en $\mathbf 1^\perp\subset\mathbb R^n$.
 
-**Demostración · [Proposición 3.4](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-orbita-afin).** Centrar anula $\mathbf 1b^\top$ y deja $Y'=YA^\top$ si $X'=XA^\top+\mathbf 1b^\top$. Entonces las columnas de $Y'$ son combinaciones de las de $Y$ y, como $A$ es invertible, generan lo mismo. Recíprocamente, si $\operatorname{col}(Y')=\operatorname{col}(Y)$, cada columna de $Y'$ es combinación lineal de las de $Y$, o sea $Y'=YB$ para una matriz $B$ de $p\times p$; por rango, $B$ es invertible. Con $A^\top=B$ y $b=\bar x'-A\bar x$ (las medias), $X'=XA^\top+\mathbf 1b^\top$. $\blacksquare$
+**Demostración · [Proposición 3.4](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-orbita-afin).** Centrar anula $\mathbf 1b^\top$ y deja $Y'=YA^\top$ si $X'=XA^\top+\mathbf 1b^\top$. Entonces las columnas de $Y'$ son combinaciones de las de $Y$ y, como $A$ es invertible, generan lo mismo. Recíprocamente, si $\operatorname{col}(Y')=\operatorname{col}(Y)$, cada columna de $Y'$ es combinación lineal de las de $Y$, o sea $Y'=YB$ para una matriz $B$ de $p\times p$; por rango, $B$ es invertible. Con $A^\top=B$ y $b=\bar x'-A\bar x$ (las medias), $X'=XA^\top+\mathbf 1b^\top$.
 
 ∎
 
 **Corolario 3.5**. Sea $H=Y(Y^\top Y)^{-1}Y^\top$ la matriz de proyección sobre $\operatorname{col}(Y)$, con entradas $h_{ij}$. La distancia de Mahalanobis entre los individuos $i$ y $j$ (con $S=Y^\top Y/n$) cumple $d_M^2(i,j)=n\,(h_{ii}+h_{jj}-2h_{ij})$. En particular **solo depende de la órbita** de la nube.
 
-**Demostración · [Corolario 3.5](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-sombrero).** Con $y_i^\top$ la fila $i$ de $Y$, $h_{ij}=y_i^\top(Y^\top Y)^{-1}y_j$. Entonces $d_M^2(i,j)=(y_i-y_j)^\top S^{-1}(y_i-y_j)=n\,(y_i-y_j)^\top(Y^\top Y)^{-1}(y_i-y_j)$, y al desarrollar el producto salen $h_{ii}+h_{jj}-2h_{ij}$. $H$ depende solo del subespacio $\operatorname{col}(Y)$ y no de la base que lo genera. $\blacksquare$
+**Demostración · [Corolario 3.5](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-sombrero).** Con $y_i^\top$ la fila $i$ de $Y$, $h_{ij}=y_i^\top(Y^\top Y)^{-1}y_j$. Entonces $d_M^2(i,j)=(y_i-y_j)^\top S^{-1}(y_i-y_j)=n\,(y_i-y_j)^\top(Y^\top Y)^{-1}(y_i-y_j)$, y al desarrollar el producto salen $h_{ii}+h_{jj}-2h_{ij}$. $H$ depende solo del subespacio $\operatorname{col}(Y)$ y no de la base que lo genera.
 
 ∎
 
@@ -82,7 +82,7 @@ El grupo afín tiene además una propiedad estadística notable. Una métrica es
 
 **Proposición 3.7** (el espacio de las métricas es GL(p)/O(p)). El grupo $GL(p)$ actúa sobre las matrices simétricas definidas positivas de $p\times p$ por $A\cdot M=A^{-\top}MA^{-1}$. La acción es transitiva (hay una sola órbita) y el estabilizador de la identidad es el grupo ortogonal $O(p)=\{Q: Q^\top Q=I\}$. Así, el conjunto de las métricas se identifica con el cociente $GL(p)/O(p)$, de dimensión $p^2-\frac{p(p-1)}2=\frac{p(p+1)}2$.
 
-**Demostración · [Proposición 3.7](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-metricas).** Es una acción: $(AB)\cdot M=(AB)^{-\top}M(AB)^{-1}=A^{-\top}(B^{-\top}MB^{-1})A^{-1}$. Es transitiva: toda $M$ simétrica definida positiva se factoriza como $M=C^\top C$ con $C$ invertible (factorización de Cholesky, *Cholesky decomposition*, o raíz cuadrada); con $A=C^{-1}$ se tiene $A\cdot I=A^{-\top}A^{-1}=C^\top C=M$. El estabilizador de $I$ es el de las $A$ con $A^{-\top}A^{-1}=I$, o sea $(A A^\top)^{-1}=I$, es decir $AA^\top=I$: las matrices ortogonales. La dimensión sale de $\dim GL(p)=p^2$ y $\dim O(p)=p(p-1)/2$. $\blacksquare$
+**Demostración · [Proposición 3.7](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-metricas).** Es una acción: $(AB)\cdot M=(AB)^{-\top}M(AB)^{-1}=A^{-\top}(B^{-\top}MB^{-1})A^{-1}$. Es transitiva: toda $M$ simétrica definida positiva se factoriza como $M=C^\top C$ con $C$ invertible (factorización de Cholesky, *Cholesky decomposition*, o raíz cuadrada); con $A=C^{-1}$ se tiene $A\cdot I=A^{-\top}A^{-1}=C^\top C=M$. El estabilizador de $I$ es el de las $A$ con $A^{-\top}A^{-1}=I$, o sea $(A A^\top)^{-1}=I$, es decir $AA^\top=I$: las matrices ortogonales. La dimensión sale de $\dim GL(p)=p^2$ y $\dim O(p)=p(p-1)/2$.
 
 ∎
 
@@ -138,7 +138,7 @@ $$
 
 El desplazamiento $b$ no interviene. Si $A$ es invertible y $\Sigma$ también, $\Sigma'^{-1}=A^{-\top}\Sigma^{-1}A^{-1}$.
 
-**Demostración · [Teorema 3.8](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-covarianza).** Por linealidad de la media, $g'=\sum d_i(Ax_i+b)=Ag+b$. Entonces $x_i'-g'=A(x_i-g)$, y la tabla centrada nueva es $Y'=YA^\top$. Por definición, $\Sigma'=\frac1n{Y'}^\top Y'=\frac1nAY^\top YA^\top=A\Sigma A^\top$. La inversa sale de $(A\Sigma A^\top)^{-1}=A^{-\top}\Sigma^{-1}A^{-1}$, que existe cuando $A$ y $\Sigma$ son invertibles. $\blacksquare$
+**Demostración · [Teorema 3.8](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-covarianza).** Por linealidad de la media, $g'=\sum d_i(Ax_i+b)=Ag+b$. Entonces $x_i'-g'=A(x_i-g)$, y la tabla centrada nueva es $Y'=YA^\top$. Por definición, $\Sigma'=\frac1n{Y'}^\top Y'=\frac1nAY^\top YA^\top=A\Sigma A^\top$. La inversa sale de $(A\Sigma A^\top)^{-1}=A^{-\top}\Sigma^{-1}A^{-1}$, que existe cuando $A$ y $\Sigma$ son invertibles.
 
 ∎
 
@@ -150,7 +150,7 @@ Con la nube de temperatura y mortalidad estandarizadas ($\rho=0{,}530$), estirar
 
 **Proposición 3.9** (la elipse de covarianza se manda a la elipse de covarianza). La transformación $x\mapsto Ax$ lleva la elipse $E_\Sigma=\{x: x^\top\Sigma^{-1}x\le c^2\}$ a $E_{A\Sigma A^\top}$. Si $A$ es ortogonal, los ejes de la elipse nueva son las imágenes de los de la vieja; en general no lo son.
 
-**Demostración · [Proposición 3.9](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-elipse).** Si $x'=Ax$, entonces $x'^\top(A\Sigma A^\top)^{-1}x'=x^\top A^\top A^{-\top}\Sigma^{-1}A^{-1}Ax=x^\top\Sigma^{-1}x$: $x\in E_\Sigma$ si y solo si $Ax\in E_{A\Sigma A^\top}$. Los ejes de la primera elipse son los vectores propios $u_k$ de $\Sigma$. Para saber si $Au_k$ es vector propio de la nueva, se calcula $(A\Sigma A^\top)(Au_k)=A\Sigma(A^\top A)u_k$. Si $A^\top A=I$ queda $A\Sigma u_k=\lambda_kAu_k$: sí lo es. Si $A^\top A\neq I$, aparece un factor $A^\top A$ entre $\Sigma$ y $u_k$ y en general el resultado no es un múltiplo de $Au_k$. En el ejemplo, la imagen del eje viejo forma $14{,}0^\circ$ con el eje horizontal y el eje de la elipse nueva forma $7{,}9^\circ$. $\blacksquare$
+**Demostración · [Proposición 3.9](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-elipse).** Si $x'=Ax$, entonces $x'^\top(A\Sigma A^\top)^{-1}x'=x^\top A^\top A^{-\top}\Sigma^{-1}A^{-1}Ax=x^\top\Sigma^{-1}x$: $x\in E_\Sigma$ si y solo si $Ax\in E_{A\Sigma A^\top}$. Los ejes de la primera elipse son los vectores propios $u_k$ de $\Sigma$. Para saber si $Au_k$ es vector propio de la nueva, se calcula $(A\Sigma A^\top)(Au_k)=A\Sigma(A^\top A)u_k$. Si $A^\top A=I$ queda $A\Sigma u_k=\lambda_kAu_k$: sí lo es. Si $A^\top A\neq I$, aparece un factor $A^\top A$ entre $\Sigma$ y $u_k$ y en general el resultado no es un múltiplo de $Au_k$. En el ejemplo, la imagen del eje viejo forma $14{,}0^\circ$ con el eje horizontal y el eje de la elipse nueva forma $7{,}9^\circ$.
 
 ∎
 
@@ -186,7 +186,7 @@ $$
 d_M'(x',y')^2=(x-y)^\top A^\top A^{-\top}\Sigma^{-1}A^{-1}A(x-y)=(x-y)^\top\Sigma^{-1}(x-y)=d_M(x,y)^2,
 $$
 
-porque $A^\top A^{-\top}=I$ y $A^{-1}A=I$. $\blacksquare$
+porque $A^\top A^{-\top}=I$ y $A^{-1}A=I$.
 
 ∎
 
@@ -194,7 +194,7 @@ Si $A$ **no** es invertible, la nube se aplasta sobre un subespacio, $\Sigma'=A\
 
 **Teorema 3.11** (la euclídea solo es invariante ante isometrías). Una matriz $A$ conserva la norma euclídea ($\|Ax\|=\|x\|$ para todo $x$) si y solo si $A^\top A=I$. Por tanto, la distancia euclídea es invariante ante $x\mapsto Ax+b$ si y solo si $A$ es ortogonal (rotaciones y reflexiones), con $b$ cualquiera.
 
-**Demostración · [Teorema 3.11](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-euclidea).** Si $A^\top A=I$, $\|Ax\|^2=x^\top A^\top Ax=\|x\|^2$. Recíprocamente, si $\|Ax\|^2=\|x\|^2$ para todo $x$, con $B=A^\top A-I$ simétrica se tiene $x^\top Bx=0$ para todo $x$. Aplicado a $x=e_i$ da $B_{ii}=0$; aplicado a $e_i+e_j$ da $B_{ii}+2B_{ij}+B_{jj}=0$, o sea $B_{ij}=0$. Entonces $B=0$. La distancia entre $Ax+b$ y $Ay+b$ es $\|A(x-y)\|$, que vale $\|x-y\|$ para todo par si y solo si $A$ conserva normas. $\blacksquare$
+**Demostración · [Teorema 3.11](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-euclidea).** Si $A^\top A=I$, $\|Ax\|^2=x^\top A^\top Ax=\|x\|^2$. Recíprocamente, si $\|Ax\|^2=\|x\|^2$ para todo $x$, con $B=A^\top A-I$ simétrica se tiene $x^\top Bx=0$ para todo $x$. Aplicado a $x=e_i$ da $B_{ii}=0$; aplicado a $e_i+e_j$ da $B_{ii}+2B_{ij}+B_{jj}=0$, o sea $B_{ij}=0$. Entonces $B=0$. La distancia entre $Ax+b$ y $Ay+b$ es $\|A(x-y)\|$, que vale $\|x-y\|$ para todo par si y solo si $A$ conserva normas.
 
 ∎
 
@@ -311,7 +311,7 @@ Los tres movimientos básicos de la tabla son tres subgrupos del afín. **Centra
 
 **Teorema 3.12** (los valores propios de la covarianza: invariantes ante rotaciones, no ante escalas). Si $A$ es ortogonal, $A\Sigma A^\top$ y $\Sigma$ tienen los mismos valores propios y los vectores propios de $A\Sigma A^\top$ son $Au_k$. Recíprocamente, si $A$ es invertible y $A\Sigma A^\top$ tiene los mismos valores propios que $\Sigma$ **para toda** covarianza $\Sigma$, entonces $A$ es ortogonal.
 
-**Demostración · [Teorema 3.12](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-propios).** Si $A^\top=A^{-1}$, $A\Sigma A^\top=A\Sigma A^{-1}$ es semejante a $\Sigma$, y semejantes tienen el mismo polinomio característico; además, $\Sigma u_k=\lambda_ku_k$ da $(A\Sigma A^\top)(Au_k)=A\Sigma u_k=\lambda_kAu_k$. Recíprocamente, tomando $\Sigma=I$, que tiene todos sus valores propios iguales a 1, $AA^\top$ debe tener también todos iguales a 1; siendo simétrica y diagonalizable, $AA^\top=I$, y $A$ es ortogonal. $\blacksquare$
+**Demostración · [Teorema 3.12](https://aaramirez.github.io/mate-multivariante/03-invarianza-y-geometrias-de-klein.html#mv03-propios).** Si $A^\top=A^{-1}$, $A\Sigma A^\top=A\Sigma A^{-1}$ es semejante a $\Sigma$, y semejantes tienen el mismo polinomio característico; además, $\Sigma u_k=\lambda_ku_k$ da $(A\Sigma A^\top)(Au_k)=A\Sigma u_k=\lambda_kAu_k$. Recíprocamente, tomando $\Sigma=I$, que tiene todos sus valores propios iguales a 1, $AA^\top$ debe tener también todos iguales a 1; siendo simétrica y diagonalizable, $AA^\top=I$, y $A$ es ortogonal.
 
 ∎
 
@@ -327,7 +327,7 @@ $$
 \rho'_{jk}=\frac{d_jd_k\,\sigma_{jk}}{|d_j|\sqrt{\sigma_{jj}}\;|d_k|\sqrt{\sigma_{kk}}}=\operatorname{sgn}(d_j)\operatorname{sgn}(d_k)\,\rho_{jk}.
 $$
 
-Con $d_j,d_k>0$ el factor es $1$. $\blacksquare$
+Con $d_j,d_k>0$ el factor es $1$.
 
 ∎
 
